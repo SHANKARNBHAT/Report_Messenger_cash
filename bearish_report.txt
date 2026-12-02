@@ -1,7 +1,16 @@
-Generated on: 2026-12-01 16:40:24
+Generated on: 2026-12-02 11:49:52
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
+  ANANTRAJ  2026-12-02 SMA_Crossover BEARISH   451.30         1
+BHARATFORG  2026-12-02 SMA_Crossover BEARISH  1792.50         1
+      JSFB  2026-12-02 SMA_Crossover BEARISH   406.65         1
+    M&MFIN  2026-12-02 SMA_Crossover BEARISH   283.30         1
+SUPREMEIND  2026-12-02 SMA_Crossover BEARISH  3244.00         1
+  TEJASNET  2026-12-02 SMA_Crossover BEARISH   439.75         1
+   TIINDIA  2026-12-02 SMA_Crossover BEARISH  2262.70         1
+       VMM  2026-12-02 SMA_Crossover BEARISH    93.00         1
+ WAAREERTL  2026-12-02 SMA_Crossover BEARISH   757.60         1
    ABSLAMC  2026-12-01 SMA_Crossover BEARISH   920.65         1
 ADANIGREEN  2026-12-01  RSI_Strategy BEARISH  1215.00         1
 JAYNECOIND  2026-12-01 SMA_Crossover BEARISH    89.24         1
@@ -82,10 +91,3 @@ NATIONALUM  2026-11-18 SMA_Crossover BEARISH   308.10         1
       VEDL  2026-11-18 SMA_Crossover BEARISH   245.40         1
        VMM  2026-11-18 SMA_Crossover BEARISH    90.23         1
 WAAREEENER  2026-11-18 SMA_Crossover BEARISH  2392.00         1
- BRITANNIA  2026-11-17 SMA_Crossover BEARISH  4700.00         1
- COALINDIA  2026-11-17 SMA_Crossover BEARISH   391.55         1
-     ENRIN  2026-11-17 SMA_Crossover BEARISH  3021.50         1
-GENUSPOWER  2026-11-17 SMA_Crossover BEARISH   276.85         1
-       KEI  2026-11-17 SMA_Crossover BEARISH  3851.00         1
-   POLYCAB  2026-11-17 SMA_Crossover BEARISH  7702.00         1
-SAMMAANCAP  2026-11-17 SMA_Crossover BEARISH   131.29         1
