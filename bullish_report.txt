@@ -1,7 +1,28 @@
-Generated on: 2026-12-03 13:26:22
+Generated on: 2026-12-04 10:43:47
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
+    360ONE  2026-12-04  RSI_Strategy BULLISH  1220.00         1
+  AEGISLOG  2026-12-04  RSI_Strategy BULLISH  1399.50         1
+      CAMS  2026-12-04 SMA_Crossover BULLISH   734.60         1
+   HCLTECH  2026-12-04 SMA_Crossover BULLISH  1438.80         1
+     IREDA  2026-12-04 SMA_Crossover BULLISH   124.54         1
+       ITC  2026-12-04  RSI_Strategy BULLISH   302.15         1
+     KROSS  2026-12-04 SMA_Crossover BULLISH   283.60         1
+ LICHSGFIN  2026-12-04  RSI_Strategy BULLISH   604.00         1
+      LICI  2026-12-04 SMA_Crossover BULLISH   405.00         1
+       LMW  2026-12-04  RSI_Strategy BULLISH 18105.00         1
+       LTM  2026-12-04 SMA_Crossover BULLISH  4260.80         1
+PNBHOUSING  2026-12-04 SMA_Crossover BULLISH  1162.80         1
+   RBLBANK  2026-12-04  RSI_Strategy BULLISH   408.90         1
+  SAGILITY  2026-12-04 SMA_Crossover BULLISH    45.10         1
+      SBCL  2026-12-04  RSI_Strategy BULLISH  1181.20         1
+      SBIN  2026-12-04  RSI_Strategy BULLISH  1126.90         1
+  TATACHEM  2026-12-04  RSI_Strategy BULLISH   709.10         1
+     TECHM  2026-12-04 SMA_Crossover BULLISH   913.90         1
+      TMCV  2026-12-04 SMA_Crossover BULLISH   433.55         1
+UTTAMSUGAR  2026-12-04  RSI_Strategy BULLISH   405.10         1
+     WIPRO  2026-12-04 SMA_Crossover BULLISH   195.49         1
 ADANIPORTS  2026-12-03 SMA_Crossover BULLISH  1921.90         1
 ADANIPOWER  2026-12-03 SMA_Crossover BULLISH   200.00         1
    ASTERDM  2026-12-03 SMA_Crossover BULLISH   772.95         1
@@ -162,31 +183,3 @@ PIDILITIND  2026-11-20  RSI_Strategy BULLISH  1620.00         1
  RATNAVEER  2026-11-20  RSI_Strategy BULLISH   370.25         1
    SBILIFE  2026-11-20  RSI_Strategy BULLISH  1826.50         1
 WELSPUNLIV  2026-11-20  RSI_Strategy BULLISH   268.78         1
-    CPPLUS  2026-11-19 SMA_Crossover BULLISH  4023.20         1
- CRAFTSMAN  2026-11-19  RSI_Strategy BULLISH 11930.00         1
-    CYIENT  2026-11-19 SMA_Crossover BULLISH  1111.00         1
-  DCMSRIND  2026-11-19 SMA_Crossover BULLISH    57.94         1
- DELHIVERY  2026-11-19  RSI_Strategy BULLISH   456.70         1
- EICHERMOT  2026-11-19  RSI_Strategy BULLISH  8058.50         1
-     GLAND  2026-11-19  RSI_Strategy BULLISH  3292.90         1
-  GODREJCP  2026-11-19  RSI_Strategy BULLISH   929.50         1
-   HAVELLS  2026-11-19  RSI_Strategy BULLISH  1200.80         1
-HEROMOTOCO  2026-11-19 SMA_Crossover BULLISH  5556.00         1
- HINDPETRO  2026-11-19  RSI_Strategy BULLISH   390.00         1
-HINDUNILVR  2026-11-19  RSI_Strategy BULLISH  2074.20         1
-   HYUNDAI  2026-11-19  RSI_Strategy BULLISH  2219.20         1
-KALYANKJIL  2026-11-19  RSI_Strategy BULLISH   661.00         1
-  LGEINDIA  2026-11-19 SMA_Crossover BULLISH  1716.20         1
-    MARUTI  2026-11-19  RSI_Strategy BULLISH 13589.00         1
-       MCX  2026-11-19  RSI_Strategy BULLISH  3645.00         1
-    MOLBIO  2026-11-19  RSI_Strategy BULLISH  1526.40         1
- MOTHERSON  2026-11-19 SMA_Crossover BULLISH   165.44         1
-    NAZARA  2026-11-19  RSI_Strategy BULLISH   425.55         1
-    QPOWER  2026-11-19  RSI_Strategy BULLISH  1619.10         1
-   SANSERA  2026-11-19  RSI_Strategy BULLISH  4720.90         1
- SHADOWFAX  2026-11-19  RSI_Strategy BULLISH   313.60         1
- SUNPHARMA  2026-11-19  RSI_Strategy BULLISH  1900.00         1
-  TVSMOTOR  2026-11-19  RSI_Strategy BULLISH  4601.40         1
-   URBANCO  2026-11-19  RSI_Strategy BULLISH   176.05         1
-    VOLTAS  2026-11-19  RSI_Strategy BULLISH  1237.00         1
-WOCKPHARMA  2026-11-19  RSI_Strategy BULLISH  2187.00         1

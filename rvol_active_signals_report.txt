@@ -1,54 +1,49 @@
-Generated on: 2026-12-03 13:26:22
+Generated on: 2026-12-04 10:43:47
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
-    symbol      strategy    bias last_trigger  lot_size rvol  atr14 daily_range    close
-AARTIPHARM  RSI_Strategy BULLISH   2026-11-23         1 1.45  40.65       46.90  1070.70
-   ACUTAAS  RSI_Strategy BULLISH   2026-11-25         1 1.23 134.84      107.00  4190.00
-    APOLLO SMA_Crossover BULLISH   2026-11-27         1 1.12  19.64       20.20   454.80
-AUROPHARMA  RSI_Strategy BULLISH   2026-12-03         1 1.23  41.74       55.00  1878.40
-BAJAJFINSV  RSI_Strategy BULLISH   2026-11-25         1 1.04  48.69       31.70  1818.00
-       BEL  RSI_Strategy BULLISH   2026-11-27         1 1.53   8.35        7.70   424.20
-    BIOCON SMA_Crossover BEARISH   2026-11-23         1 1.75   9.04       15.20   378.80
- BRITANNIA  RSI_Strategy BULLISH   2026-11-26         1 1.02 135.01       96.90  4835.60
-       BSE  RSI_Strategy BULLISH   2026-11-26         1 1.05 128.66      104.10  4078.60
-     CIPLA  RSI_Strategy BULLISH   2026-12-03         1 2.46  30.06       41.50  1464.00
-    CONCOR SMA_Crossover BEARISH   2026-11-23         1 1.73   9.83       13.75   407.50
- CRAFTSMAN  RSI_Strategy BULLISH   2026-11-19         1 1.07 420.36      339.00 12368.00
-  CROMPTON  RSI_Strategy BEARISH   2026-12-03         1 5.44   7.14       13.85   193.57
-    CYIENT SMA_Crossover BULLISH   2026-11-20         1 8.40  46.87       97.20  1320.40
- DELTACORP SMA_Crossover BULLISH   2026-12-03         1 1.13   5.29        4.55    77.00
-   DRREDDY SMA_Crossover BULLISH   2026-12-03         1 1.50  26.80       36.00  1405.00
-   EMUDHRA SMA_Crossover BEARISH   2026-11-26         1 3.69  16.39       34.00   402.45
-ENGINERSIN SMA_Crossover BULLISH   2026-11-27         1 1.18  10.90        8.35   310.45
-     ENRIN  RSI_Strategy BULLISH   2026-12-02         1 1.63 134.34      142.20  3418.00
-    FORTIS  RSI_Strategy BULLISH   2026-12-03         1 4.21  25.76       70.50   872.75
-       FSL SMA_Crossover BULLISH   2026-12-03         1 2.18   9.86       15.85   287.65
-      GAIL  RSI_Strategy BULLISH   2026-12-03         1 1.10   3.98        3.72   189.96
-      GRSE SMA_Crossover BEARISH   2026-11-20         1 1.16  65.01       66.80  2224.50
-   ICICIGI  RSI_Strategy BULLISH   2026-11-20         1 2.49  41.70       62.90  1700.00
-      IDBI SMA_Crossover BEARISH   2026-11-23         1 2.88   1.39        1.45    75.31
-INDUSINDBK  RSI_Strategy BULLISH   2026-11-20         1 1.38  29.61       26.85   926.00
-JAYNECOIND SMA_Crossover BEARISH   2026-12-01         1 1.92   2.58        4.34    92.48
-KARURVYSYA  RSI_Strategy BEARISH   2026-12-03         1 2.35  13.86       26.10   332.00
-LALPATHLAB  RSI_Strategy BULLISH   2026-11-23         1 1.72  58.16       62.50  1992.90
-       LMW SMA_Crossover BULLISH   2026-12-03         1 1.71 512.21      780.00 17830.00
-      LTTS SMA_Crossover BULLISH   2026-11-26         1 1.16 114.81       77.60  4358.80
-     LUPIN SMA_Crossover BEARISH   2026-11-23         1 1.34  47.94       42.50  2115.80
-   MANKIND  RSI_Strategy BULLISH   2026-11-25         1 1.07  53.88       62.70  2735.00
- MAXHEALTH  RSI_Strategy BULLISH   2026-12-02         1 1.03  34.08       63.00  1110.00
-   MAZDOCK SMA_Crossover BEARISH   2026-11-23         1 1.84  51.43       55.70  1946.00
- MOTHERSON SMA_Crossover BULLISH   2026-11-19         1 1.07   5.66        5.90   167.20
-    NETWEB SMA_Crossover BEARISH   2026-11-20         1 1.88 146.61      270.00  4478.40
-PIRAMALFIN SMA_Crossover BEARISH   2026-11-23         1 1.09  65.65       77.80  1881.30
- PPLPHARMA  RSI_Strategy BULLISH   2026-12-01         1 1.26   9.32        9.01   252.55
-     PTCIL  RSI_Strategy BULLISH   2026-11-27         1 1.69 783.93      935.00 27405.00
-    QPOWER  RSI_Strategy BULLISH   2026-12-02         1 1.52  80.40      105.00  1741.30
-      SBCL  RSI_Strategy BULLISH   2026-12-02         1 1.12  49.59       65.00  1122.80
-   SBICARD SMA_Crossover BEARISH   2026-11-27         1 1.40  15.62       28.55   562.00
-    SWIGGY SMA_Crossover BEARISH   2026-12-03         1 1.41   7.93       15.17   181.76
-     TITAN SMA_Crossover BULLISH   2026-11-27         1 1.04 120.43      112.80  4612.40
-UJJIVANSFB SMA_Crossover BEARISH   2026-11-26         1 1.27   2.10        3.14    54.62
-   URBANCO  RSI_Strategy BULLISH   2026-11-19         1 2.85   9.74       16.82   195.89
-       VMM SMA_Crossover BEARISH   2026-12-02         1 1.01   3.05        3.60    90.84
-    VOLTAS  RSI_Strategy BULLISH   2026-12-03         1 1.44  42.67       40.80  1214.30
-ZENSARTECH SMA_Crossover BULLISH   2026-12-03         1 1.23  19.39       21.50   551.40
+    symbol      strategy    bias last_trigger  lot_size rvol  atr14 daily_range   close
+AARTIPHARM  RSI_Strategy BULLISH   2026-11-23         1 1.29  44.42       82.60 1119.50
+ASTRAMICRO SMA_Crossover BULLISH   2026-11-27         1 1.12  55.64       83.30 1727.50
+BAJFINANCE  RSI_Strategy BULLISH   2026-11-25         1 1.04  28.21       35.60 1060.50
+BANDHANBNK SMA_Crossover BEARISH   2026-11-27         1 1.47   5.15        7.15  157.15
+    BIOCON SMA_Crossover BEARISH   2026-11-23         1 1.03   9.13        8.50  377.00
+ BRITANNIA  RSI_Strategy BULLISH   2026-11-26         1 1.11 137.41      102.30 4898.00
+     CIPLA  RSI_Strategy BULLISH   2026-12-03         1 1.20  30.43       32.10 1470.00
+  CROMPTON  RSI_Strategy BEARISH   2026-12-03         1 2.07   7.00        5.15  192.00
+    CYIENT SMA_Crossover BULLISH   2026-11-20         1 1.20  46.63       38.00 1332.10
+  DCMSRIND SMA_Crossover BULLISH   2026-11-27         1 1.45   3.27        3.18   66.37
+   DRREDDY SMA_Crossover BULLISH   2026-12-03         1 1.15  27.01       31.20 1383.60
+    ELECON SMA_Crossover BEARISH   2026-12-04         1 1.38  13.31       13.90  439.40
+   EMUDHRA SMA_Crossover BEARISH   2026-11-26         1 2.39  18.59       35.65  442.65
+ENGINERSIN SMA_Crossover BULLISH   2026-11-27         1 1.18  11.35       14.10  299.05
+     GROWW  RSI_Strategy BULLISH   2026-11-27         1 1.28   7.56       14.64  241.09
+      GRSE SMA_Crossover BEARISH   2026-11-20         1 1.20  67.69       74.00 2224.20
+   HCLTECH SMA_Crossover BULLISH   2026-12-04         1 1.54  43.19       48.70 1438.80
+HEROMOTOCO  RSI_Strategy BULLISH   2026-11-25         1 1.21 156.96      128.00 5413.00
+HINDUNILVR  RSI_Strategy BULLISH   2026-11-25         1 1.53  53.91       67.10 2207.00
+      IDBI SMA_Crossover BEARISH   2026-11-23         1 1.12   1.42        1.71   76.46
+JAYNECOIND SMA_Crossover BEARISH   2026-12-01         1 1.71   2.68        3.63   94.51
+KARURVYSYA  RSI_Strategy BEARISH   2026-12-03         1 1.82  14.14       13.60  327.50
+LALPATHLAB  RSI_Strategy BULLISH   2026-11-23         1 1.84  57.64       40.80 1991.00
+ LICHSGFIN  RSI_Strategy BULLISH   2026-12-04         1 2.29  20.45       27.15  604.00
+     LODHA  RSI_Strategy BULLISH   2026-11-26         1 1.02  51.31       53.50 1244.00
+       LTF SMA_Crossover BEARISH   2026-11-20         1 1.45   8.02       10.55  263.30
+       LTM SMA_Crossover BULLISH   2026-12-04         1 1.02 129.35       61.00 4260.80
+     PAYTM SMA_Crossover BULLISH   2026-11-26         1 1.16  71.79       59.50 1745.00
+PNBHOUSING SMA_Crossover BULLISH   2026-12-04         1 2.26  37.68       58.10 1162.80
+    QPOWER  RSI_Strategy BULLISH   2026-12-02         1 1.01  80.94       68.00 1712.40
+ RATNAVEER  RSI_Strategy BULLISH   2026-11-20         1 1.27  24.23       41.70  480.05
+   RBLBANK  RSI_Strategy BULLISH   2026-12-04         1 2.54  11.76       26.70  408.90
+SAMMAANCAP SMA_Crossover BEARISH   2026-11-20         1 1.73   4.17        4.81  122.52
+      SBCL  RSI_Strategy BULLISH   2026-12-04         1 1.67  52.83       64.10 1181.20
+   SBICARD SMA_Crossover BEARISH   2026-11-27         1 1.50  15.76       17.95  557.95
+   SKYGOLD SMA_Crossover BULLISH   2026-12-01         1 1.48  54.34       59.35  893.45
+SUPREMEIND SMA_Crossover BEARISH   2026-12-02         1 1.48  80.21      111.20 3146.30
+    SWIGGY SMA_Crossover BEARISH   2026-12-03         1 1.66   7.87        8.29  177.36
+  TATACHEM  RSI_Strategy BULLISH   2026-12-04         1 2.99  31.95       68.15  709.10
+       TCS  RSI_Strategy BULLISH   2026-11-25         1 1.01  79.40       42.80 2546.00
+     TECHM SMA_Crossover BULLISH   2026-12-04         1 1.29  28.10       21.00  913.90
+UJJIVANSFB SMA_Crossover BEARISH   2026-11-26         1 1.22   2.14        1.57   54.30
+UTTAMSUGAR  RSI_Strategy BULLISH   2026-12-04         1 1.38  20.52       21.30  405.10
+       VMM SMA_Crossover BEARISH   2026-12-02         1 2.47   3.09        3.54   88.85
+     WIPRO SMA_Crossover BULLISH   2026-12-04         1 1.16   5.45        3.99  195.49

@@ -1,7 +1,13 @@
-Generated on: 2026-12-03 13:26:22
+Generated on: 2026-12-04 10:43:47
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
+BHARATFORG  2026-12-04 SMA_Crossover BEARISH  1804.00         1
+    ELECON  2026-12-04 SMA_Crossover BEARISH   439.40         1
+       OIL  2026-12-04 SMA_Crossover BEARISH   425.70         1
+   THERMAX  2026-12-04 SMA_Crossover BEARISH  2746.90         1
+   TIINDIA  2026-12-04 SMA_Crossover BEARISH  2253.40         1
+ WAAREERTL  2026-12-04 SMA_Crossover BEARISH   729.15         1
    ABSLAMC  2026-12-03 SMA_Crossover BEARISH   907.00         1
   CROMPTON  2026-12-03  RSI_Strategy BEARISH   193.57         1
 KARURVYSYA  2026-12-03  RSI_Strategy BEARISH   332.00         1
@@ -65,9 +71,3 @@ HINDCOPPER  2026-11-20 SMA_Crossover BEARISH   419.05         1
       RVNL  2026-11-20 SMA_Crossover BEARISH   191.00         1
 SAMMAANCAP  2026-11-20 SMA_Crossover BEARISH   124.93         1
  TATASTEEL  2026-11-20 SMA_Crossover BEARISH   178.00         1
-     ALKEM  2026-11-19 SMA_Crossover BEARISH  5145.00         1
-CHOLAHLDNG  2026-11-19 SMA_Crossover BEARISH  1412.20         1
-MUTHOOTFIN  2026-11-19 SMA_Crossover BEARISH  2618.00         1
-  PINELABS  2026-11-19 SMA_Crossover BEARISH   161.24         1
-       SCI  2026-11-19 SMA_Crossover BEARISH   249.30         1
-       VBL  2026-11-19 SMA_Crossover BEARISH   420.50         1

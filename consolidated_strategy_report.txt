@@ -1,20 +1,19 @@
-Generated on: 2026-12-03 13:26:22
+Generated on: 2026-12-04 10:43:47
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
 ## bullish_overlaps
     symbol  lot_size last_close active
    ASTERDM         1     779.30      -
    COFORGE         1    2086.70      -
-    CPPLUS         1    4023.20      -
    DRREDDY         1    1378.30      -
-   HCLTECH         1    1468.60      -
-HEROMOTOCO         1    5556.00      -
+   HCLTECH         1    1468.60 ACTIVE
       INFY         1    1183.00      -
     ITBEES         1      35.75      -
-  LGEINDIA         1    1716.20      -
+  LGEINDIA         1    1818.40      -
+       LMW         1   16998.00      -
       LTTS         1    4222.60      -
 PERSISTENT         1    6124.00      -
-     PTCIL         1   24120.00 ACTIVE
+     PTCIL         1   24120.00      -
        TCS         1    2460.00      -
      TECHM         1    1801.20      -
 UTTAMSUGAR         1     381.80      -
@@ -28,40 +27,6 @@ CROMPTON         1     211.00 ACTIVE
 
 ## signal_log
     symbol signal_date strategy_type    bias  lot_size
-     ALKEM  2026-11-19 SMA_Crossover BEARISH         1
-CHOLAHLDNG  2026-11-19 SMA_Crossover BEARISH         1
-    CPPLUS  2026-11-19 SMA_Crossover BULLISH         1
- CRAFTSMAN  2026-11-19  RSI_Strategy BULLISH         1
-    CYIENT  2026-11-19 SMA_Crossover BULLISH         1
-  DCMSRIND  2026-11-19 SMA_Crossover BULLISH         1
- DELHIVERY  2026-11-19  RSI_Strategy BULLISH         1
- EICHERMOT  2026-11-19  RSI_Strategy BULLISH         1
-     GLAND  2026-11-19  RSI_Strategy BULLISH         1
-  GODREJCP  2026-11-19  RSI_Strategy BULLISH         1
-   HAVELLS  2026-11-19  RSI_Strategy BULLISH         1
-HEROMOTOCO  2026-11-19 SMA_Crossover BULLISH         1
- HINDPETRO  2026-11-19  RSI_Strategy BULLISH         1
-HINDUNILVR  2026-11-19  RSI_Strategy BULLISH         1
-   HYUNDAI  2026-11-19  RSI_Strategy BULLISH         1
-KALYANKJIL  2026-11-19  RSI_Strategy BULLISH         1
-  LGEINDIA  2026-11-19 SMA_Crossover BULLISH         1
-    MARUTI  2026-11-19  RSI_Strategy BULLISH         1
-       MCX  2026-11-19  RSI_Strategy BULLISH         1
-    MOLBIO  2026-11-19  RSI_Strategy BULLISH         1
- MOTHERSON  2026-11-19 SMA_Crossover BULLISH         1
-MUTHOOTFIN  2026-11-19 SMA_Crossover BEARISH         1
-    NAZARA  2026-11-19  RSI_Strategy BULLISH         1
-  PINELABS  2026-11-19 SMA_Crossover BEARISH         1
-    QPOWER  2026-11-19  RSI_Strategy BULLISH         1
-   SANSERA  2026-11-19  RSI_Strategy BULLISH         1
-       SCI  2026-11-19 SMA_Crossover BEARISH         1
- SHADOWFAX  2026-11-19  RSI_Strategy BULLISH         1
- SUNPHARMA  2026-11-19  RSI_Strategy BULLISH         1
-  TVSMOTOR  2026-11-19  RSI_Strategy BULLISH         1
-   URBANCO  2026-11-19  RSI_Strategy BULLISH         1
-       VBL  2026-11-19 SMA_Crossover BEARISH         1
-    VOLTAS  2026-11-19  RSI_Strategy BULLISH         1
-WOCKPHARMA  2026-11-19  RSI_Strategy BULLISH         1
 APOLLOHOSP  2026-11-20  RSI_Strategy BULLISH         1
    ASTERDM  2026-11-20  RSI_Strategy BULLISH         1
 BAJAJFINSV  2026-11-20  RSI_Strategy BULLISH         1
@@ -285,3 +250,30 @@ TATACONSUM  2026-12-03 SMA_Crossover BULLISH         1
    YESBANK  2026-12-03 SMA_Crossover BEARISH         1
 ZENSARTECH  2026-12-03 SMA_Crossover BULLISH         1
  ZYDUSLIFE  2026-12-03 SMA_Crossover BULLISH         1
+    360ONE  2026-12-04  RSI_Strategy BULLISH         1
+  AEGISLOG  2026-12-04  RSI_Strategy BULLISH         1
+BHARATFORG  2026-12-04 SMA_Crossover BEARISH         1
+      CAMS  2026-12-04 SMA_Crossover BULLISH         1
+    ELECON  2026-12-04 SMA_Crossover BEARISH         1
+   HCLTECH  2026-12-04 SMA_Crossover BULLISH         1
+     IREDA  2026-12-04 SMA_Crossover BULLISH         1
+       ITC  2026-12-04  RSI_Strategy BULLISH         1
+     KROSS  2026-12-04 SMA_Crossover BULLISH         1
+ LICHSGFIN  2026-12-04  RSI_Strategy BULLISH         1
+      LICI  2026-12-04 SMA_Crossover BULLISH         1
+       LMW  2026-12-04  RSI_Strategy BULLISH         1
+       LTM  2026-12-04 SMA_Crossover BULLISH         1
+       OIL  2026-12-04 SMA_Crossover BEARISH         1
+PNBHOUSING  2026-12-04 SMA_Crossover BULLISH         1
+   RBLBANK  2026-12-04  RSI_Strategy BULLISH         1
+  SAGILITY  2026-12-04 SMA_Crossover BULLISH         1
+      SBCL  2026-12-04  RSI_Strategy BULLISH         1
+      SBIN  2026-12-04  RSI_Strategy BULLISH         1
+  TATACHEM  2026-12-04  RSI_Strategy BULLISH         1
+     TECHM  2026-12-04 SMA_Crossover BULLISH         1
+   THERMAX  2026-12-04 SMA_Crossover BEARISH         1
+   TIINDIA  2026-12-04 SMA_Crossover BEARISH         1
+      TMCV  2026-12-04 SMA_Crossover BULLISH         1
+UTTAMSUGAR  2026-12-04  RSI_Strategy BULLISH         1
+ WAAREERTL  2026-12-04 SMA_Crossover BEARISH         1
+     WIPRO  2026-12-04 SMA_Crossover BULLISH         1
