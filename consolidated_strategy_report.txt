@@ -1,10 +1,8 @@
-Generated on: 2026-12-04 10:43:47
+Generated on: 2026-12-05 10:34:13
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
 ## bullish_overlaps
     symbol  lot_size last_close active
-   ASTERDM         1     779.30      -
-   COFORGE         1    2086.70      -
    DRREDDY         1    1378.30      -
    HCLTECH         1    1468.60 ACTIVE
       INFY         1    1183.00      -
@@ -12,8 +10,6 @@ Generated on: 2026-12-04 10:43:47
   LGEINDIA         1    1818.40      -
        LMW         1   16998.00      -
       LTTS         1    4222.60      -
-PERSISTENT         1    6124.00      -
-     PTCIL         1   24120.00      -
        TCS         1    2460.00      -
      TECHM         1    1801.20      -
 UTTAMSUGAR         1     381.80      -
@@ -27,37 +23,7 @@ CROMPTON         1     211.00 ACTIVE
 
 ## signal_log
     symbol signal_date strategy_type    bias  lot_size
-APOLLOHOSP  2026-11-20  RSI_Strategy BULLISH         1
-   ASTERDM  2026-11-20  RSI_Strategy BULLISH         1
-BAJAJFINSV  2026-11-20  RSI_Strategy BULLISH         1
-   COFORGE  2026-11-20  RSI_Strategy BULLISH         1
-    CYIENT  2026-11-20 SMA_Crossover BULLISH         1
-       FSL  2026-11-20 SMA_Crossover BULLISH         1
-      GRSE  2026-11-20 SMA_Crossover BEARISH         1
-  HDFCLIFE  2026-11-20  RSI_Strategy BULLISH         1
-HINDCOPPER  2026-11-20 SMA_Crossover BEARISH         1
-   ICICIGI  2026-11-20  RSI_Strategy BULLISH         1
-      IFCI  2026-11-20 SMA_Crossover BEARISH         1
-INDUSINDBK  2026-11-20  RSI_Strategy BULLISH         1
-  JKCEMENT  2026-11-20  RSI_Strategy BULLISH         1
 LIQUIDBEES  2026-11-23 SMA_Crossover BULLISH         1
-     LODHA  2026-11-20  RSI_Strategy BULLISH         1
-       LTF  2026-11-20 SMA_Crossover BEARISH         1
-   MPHASIS  2026-11-20 SMA_Crossover BULLISH         1
-    NETWEB  2026-11-20 SMA_Crossover BEARISH         1
-     PAYTM  2026-11-20 SMA_Crossover BULLISH         1
-PERSISTENT  2026-11-20 SMA_Crossover BULLISH         1
-PERSISTENT  2026-11-20  RSI_Strategy BULLISH         1
-      PGEL  2026-11-20  RSI_Strategy BULLISH         1
-PIDILITIND  2026-11-20  RSI_Strategy BULLISH         1
-  PRESTIGE  2026-11-20  RSI_Strategy BULLISH         1
-     PTCIL  2026-11-20 SMA_Crossover BULLISH         1
- RATNAVEER  2026-11-20  RSI_Strategy BULLISH         1
-      RVNL  2026-11-20 SMA_Crossover BEARISH         1
-SAMMAANCAP  2026-11-20 SMA_Crossover BEARISH         1
-   SBILIFE  2026-11-20  RSI_Strategy BULLISH         1
- TATASTEEL  2026-11-20 SMA_Crossover BEARISH         1
-WELSPUNLIV  2026-11-20  RSI_Strategy BULLISH         1
 AARTIPHARM  2026-11-23  RSI_Strategy BULLISH         1
      ALKEM  2026-11-23 SMA_Crossover BEARISH         1
  APLAPOLLO  2026-11-23  RSI_Strategy BEARISH         1

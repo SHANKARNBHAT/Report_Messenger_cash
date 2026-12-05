@@ -1,4 +1,4 @@
-Generated on: 2026-12-04 10:43:47
+Generated on: 2026-12-05 10:34:13
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
@@ -161,25 +161,3 @@ LIQUIDBEES  2026-11-23 SMA_Crossover BULLISH  1000.00         1
 TECHNOCRAF  2026-11-23  RSI_Strategy BULLISH   519.10         1
      TITAN  2026-11-23 SMA_Crossover BULLISH  4680.00         1
   UNITDSPR  2026-11-23  RSI_Strategy BULLISH  1478.00         1
-APOLLOHOSP  2026-11-20  RSI_Strategy BULLISH  9200.00         1
-   ASTERDM  2026-11-20  RSI_Strategy BULLISH   779.30         1
-BAJAJFINSV  2026-11-20  RSI_Strategy BULLISH  1892.00         1
-   COFORGE  2026-11-20  RSI_Strategy BULLISH  2086.70         1
-    CYIENT  2026-11-20 SMA_Crossover BULLISH  1155.50         1
-       FSL  2026-11-20 SMA_Crossover BULLISH   281.45         1
-  HDFCLIFE  2026-11-20  RSI_Strategy BULLISH   588.65         1
-   ICICIGI  2026-11-20  RSI_Strategy BULLISH  1736.00         1
-INDUSINDBK  2026-11-20  RSI_Strategy BULLISH  1003.00         1
-  JKCEMENT  2026-11-20  RSI_Strategy BULLISH  5438.70         1
-     LODHA  2026-11-20  RSI_Strategy BULLISH  1218.70         1
-   MPHASIS  2026-11-20 SMA_Crossover BULLISH  2420.00         1
-     PAYTM  2026-11-20 SMA_Crossover BULLISH  1740.00         1
-PERSISTENT  2026-11-20 SMA_Crossover BULLISH  6124.00         1
-PERSISTENT  2026-11-20  RSI_Strategy BULLISH  6124.00         1
-      PGEL  2026-11-20  RSI_Strategy BULLISH   588.70         1
-PIDILITIND  2026-11-20  RSI_Strategy BULLISH  1620.00         1
-  PRESTIGE  2026-11-20  RSI_Strategy BULLISH  1680.00         1
-     PTCIL  2026-11-20 SMA_Crossover BULLISH 24120.00         1
- RATNAVEER  2026-11-20  RSI_Strategy BULLISH   370.25         1
-   SBILIFE  2026-11-20  RSI_Strategy BULLISH  1826.50         1
-WELSPUNLIV  2026-11-20  RSI_Strategy BULLISH   268.78         1
