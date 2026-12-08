@@ -1,7 +1,10 @@
-Generated on: 2026-12-08 00:31:57
+Generated on: 2026-12-08 11:17:24
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
+ADANIPOWER  2026-12-08  RSI_Strategy BEARISH   186.94         1
+      IIFL  2026-12-08  RSI_Strategy BEARISH   533.55         1
+ KIRLOSENG  2026-12-08 SMA_Crossover BEARISH  1698.90         1
 BHARATFORG  2026-12-04 SMA_Crossover BEARISH  1804.00         1
     ELECON  2026-12-04 SMA_Crossover BEARISH   439.40         1
        OIL  2026-12-04 SMA_Crossover BEARISH   425.70         1
