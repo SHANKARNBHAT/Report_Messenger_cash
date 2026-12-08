@@ -1,4 +1,4 @@
-Generated on: 2026-12-05 10:34:13
+Generated on: 2026-12-08 00:31:57
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
@@ -149,15 +149,3 @@ HINDUNILVR  2026-11-25  RSI_Strategy BULLISH  2141.80         1
      TECHM  2026-11-25  RSI_Strategy BULLISH  1801.20         1
  ZYDUSLIFE  2026-11-25 SMA_Crossover BULLISH  1236.00         1
  ZYDUSLIFE  2026-11-25  RSI_Strategy BULLISH  1236.00         1
-AARTIPHARM  2026-11-23  RSI_Strategy BULLISH  1020.65         1
-KARURVYSYA  2026-11-23  RSI_Strategy BULLISH   384.10         1
-LALPATHLAB  2026-11-23  RSI_Strategy BULLISH  2040.50         1
-LAURUSLABS  2026-11-23  RSI_Strategy BULLISH  2370.70         1
-LIQUIDBEES  2026-11-23 SMA_Crossover BULLISH  1000.00         1
-      LTTS  2026-11-23 SMA_Crossover BULLISH  4222.60         1
-      LTTS  2026-11-23  RSI_Strategy BULLISH  4222.60         1
-     TANLA  2026-11-23  RSI_Strategy BULLISH   680.50         1
-       TCS  2026-11-23 SMA_Crossover BULLISH  2460.00         1
-TECHNOCRAF  2026-11-23  RSI_Strategy BULLISH   519.10         1
-     TITAN  2026-11-23 SMA_Crossover BULLISH  4680.00         1
-  UNITDSPR  2026-11-23  RSI_Strategy BULLISH  1478.00         1
