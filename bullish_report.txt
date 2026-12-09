@@ -1,7 +1,32 @@
-Generated on: 2026-12-08 11:17:24
+Generated on: 2026-12-09 12:00:15
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
+ADANIPORTS  2026-12-09 SMA_Crossover BULLISH  1909.00         1
+    APOLLO  2026-12-09 SMA_Crossover BULLISH   452.20         1
+   ASTERDM  2026-12-09  RSI_Strategy BULLISH   791.45         1
+      CAMS  2026-12-09 SMA_Crossover BULLISH   736.40         1
+      CDSL  2026-12-09 SMA_Crossover BULLISH  1433.00         1
+ENGINERSIN  2026-12-09 SMA_Crossover BULLISH   318.15         1
+     ENRIN  2026-12-09  RSI_Strategy BULLISH  3375.00         1
+  EXIDEIND  2026-12-09 SMA_Crossover BULLISH   385.70         1
+    GESHIP  2026-12-09  RSI_Strategy BULLISH  1725.90         1
+     GVT&D  2026-12-09 SMA_Crossover BULLISH  4339.00         1
+   HDFCAMC  2026-12-09 SMA_Crossover BULLISH  2664.20         1
+       IOC  2026-12-09  RSI_Strategy BULLISH   148.76         1
+  JSWINFRA  2026-12-09 SMA_Crossover BULLISH   348.60         1
+  KPITTECH  2026-12-09  RSI_Strategy BULLISH   588.00         1
+  LGEINDIA  2026-12-09 SMA_Crossover BULLISH  1764.40         1
+LIQUIDBEES  2026-12-09 SMA_Crossover BULLISH  1000.00         1
+ MOTHERSON  2026-12-09 SMA_Crossover BULLISH   169.80         1
+    NAUKRI  2026-12-09  RSI_Strategy BULLISH  1300.00         1
+     NYKAA  2026-12-09  RSI_Strategy BULLISH   381.40         1
+       PWL  2026-12-09  RSI_Strategy BULLISH   147.16         1
+      SBIN  2026-12-09  RSI_Strategy BULLISH  1132.50         1
+    SHAILY  2026-12-09  RSI_Strategy BULLISH  3448.60         1
+ SYMBIOTEC  2026-12-09  RSI_Strategy BULLISH  1562.40         1
+  TATACHEM  2026-12-09  RSI_Strategy BULLISH   700.95         1
+ TATAELXSI  2026-12-09  RSI_Strategy BULLISH  4180.00         1
 ASIANPAINT  2026-12-08 SMA_Crossover BULLISH  2599.60         1
 ASTRAMICRO  2026-12-08 SMA_Crossover BULLISH  1710.60         1
 ATHERENERG  2026-12-08  RSI_Strategy BULLISH  2032.90         1
