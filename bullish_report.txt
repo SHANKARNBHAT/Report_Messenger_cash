@@ -1,7 +1,37 @@
-Generated on: 2026-12-10 14:52:30
+Generated on: 2026-12-11 10:58:26
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
+ASIANPAINT  2026-12-11 SMA_Crossover BULLISH  2616.60         1
+AUROPHARMA  2026-12-11  RSI_Strategy BULLISH  1901.20         1
+BAJAJ-AUTO  2026-12-11 SMA_Crossover BULLISH 10450.00         1
+BAJAJFINSV  2026-12-11 SMA_Crossover BULLISH  1865.00         1
+BAJFINANCE  2026-12-11 SMA_Crossover BULLISH  1096.00         1
+      BHEL  2026-12-11 SMA_Crossover BULLISH   433.75         1
+DATAPATTNS  2026-12-11  RSI_Strategy BULLISH  4693.00         1
+  HDFCLIFE  2026-12-11 SMA_Crossover BULLISH   591.85         1
+HEROMOTOCO  2026-12-11 SMA_Crossover BULLISH  5502.50         1
+ HINDPETRO  2026-12-11 SMA_Crossover BULLISH   393.50         1
+       ITC  2026-12-11  RSI_Strategy BULLISH   305.50         1
+  LGEINDIA  2026-12-11 SMA_Crossover BULLISH  1757.30         1
+      LICI  2026-12-11 SMA_Crossover BULLISH   406.75         1
+       LMW  2026-12-11  RSI_Strategy BULLISH 18896.00         1
+        LT  2026-12-11 SMA_Crossover BULLISH  4163.50         1
+       M&M  2026-12-11 SMA_Crossover BULLISH  3480.00         1
+       M&M  2026-12-11  RSI_Strategy BULLISH  3480.00         1
+ MAXHEALTH  2026-12-11  RSI_Strategy BULLISH  1081.90         1
+ MOTHERSON  2026-12-11 SMA_Crossover BULLISH   169.25         1
+PHOENIXLTD  2026-12-11  RSI_Strategy BULLISH  2295.80         1
+POONAWALLA  2026-12-11 SMA_Crossover BULLISH   508.10         1
+     PTCIL  2026-12-11 SMA_Crossover BULLISH 24950.00         1
+   RBLBANK  2026-12-11  RSI_Strategy BULLISH   416.00         1
+ SHADOWFAX  2026-12-11  RSI_Strategy BULLISH   323.10         1
+ SYMBIOTEC  2026-12-11  RSI_Strategy BULLISH  1641.80         1
+      TMCV  2026-12-11 SMA_Crossover BULLISH   426.40         1
+  TVSMOTOR  2026-12-11 SMA_Crossover BULLISH  4480.00         1
+   URBANCO  2026-12-11  RSI_Strategy BULLISH   189.83         1
+    VOLTAS  2026-12-11  RSI_Strategy BULLISH  1233.90         1
+ ZYDUSLIFE  2026-12-11  RSI_Strategy BULLISH  1254.90         1
        BEL  2026-12-10  RSI_Strategy BULLISH   419.30         1
 DHOOTTRANS  2026-12-10  RSI_Strategy BULLISH  1749.80         1
    FRACTAL  2026-12-10  RSI_Strategy BULLISH   853.80         1
@@ -147,34 +177,3 @@ ENGINERSIN  2026-11-27 SMA_Crossover BULLISH   300.75         1
    RAYMOND  2026-11-27  RSI_Strategy BULLISH  1278.60         1
  SHADOWFAX  2026-11-27  RSI_Strategy BULLISH   312.95         1
      TITAN  2026-11-27 SMA_Crossover BULLISH  4675.30         1
-    360ONE  2026-11-26  RSI_Strategy BULLISH  1210.00         1
- BRITANNIA  2026-11-26  RSI_Strategy BULLISH  5185.00         1
-       BSE  2026-11-26  RSI_Strategy BULLISH  3990.40         1
-      CDSL  2026-11-26  RSI_Strategy BULLISH  1441.00         1
-   HCLTECH  2026-11-26 SMA_Crossover BULLISH  1468.60         1
-   HCLTECH  2026-11-26  RSI_Strategy BULLISH  1468.60         1
-      INFY  2026-11-26 SMA_Crossover BULLISH  1183.00         1
-      INFY  2026-11-26  RSI_Strategy BULLISH  1183.00         1
-    ITBEES  2026-11-26  RSI_Strategy BULLISH    37.02         1
-     KROSS  2026-11-26 SMA_Crossover BULLISH   272.60         1
-       LMW  2026-11-26 SMA_Crossover BULLISH 16998.00         1
-     LODHA  2026-11-26  RSI_Strategy BULLISH  1261.20         1
-      LTTS  2026-11-26 SMA_Crossover BULLISH  4245.20         1
-      LTTS  2026-11-26  RSI_Strategy BULLISH  4245.20         1
-       MCX  2026-11-26  RSI_Strategy BULLISH  3835.00         1
-      MFSL  2026-11-26  RSI_Strategy BULLISH  1453.70         1
-    NUVAMA  2026-11-26 SMA_Crossover BULLISH  1854.80         1
-     PAYTM  2026-11-26 SMA_Crossover BULLISH  1768.90         1
-PERSISTENT  2026-11-26  RSI_Strategy BULLISH  6200.00         1
-   RKFORGE  2026-11-26  RSI_Strategy BULLISH   787.85         1
-   RUBICON  2026-11-26  RSI_Strategy BULLISH  1851.70         1
-   SBILIFE  2026-11-26  RSI_Strategy BULLISH  1842.30         1
-    SHAILY  2026-11-26  RSI_Strategy BULLISH  3379.60         1
- SUNPHARMA  2026-11-26  RSI_Strategy BULLISH  1915.70         1
-TORNTPHARM  2026-11-26  RSI_Strategy BULLISH  5019.10         1
-UTTAMSUGAR  2026-11-26 SMA_Crossover BULLISH   381.80         1
-     WIPRO  2026-11-26 SMA_Crossover BULLISH   196.54         1
-     WIPRO  2026-11-26  RSI_Strategy BULLISH   196.54         1
-WOCKPHARMA  2026-11-26  RSI_Strategy BULLISH  2233.70         1
-ZENSARTECH  2026-11-26 SMA_Crossover BULLISH   554.50         1
-ZENSARTECH  2026-11-26  RSI_Strategy BULLISH   554.50         1
