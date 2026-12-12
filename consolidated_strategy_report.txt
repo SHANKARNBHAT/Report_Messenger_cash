@@ -1,4 +1,4 @@
-Generated on: 2026-12-11 10:58:26
+Generated on: 2026-12-12 11:16:53
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
 ## bullish_overlaps
@@ -11,36 +11,13 @@ Generated on: 2026-12-11 10:58:26
        M&M         1    3480.00      -
 PHOENIXLTD         1    2273.00      -
 POONAWALLA         1     520.80      -
-     PTCIL         1   25460.00 ACTIVE
 TATACONSUM         1    1125.80      -
  ZYDUSLIFE         1    1205.80      -
 
 ## bearish_overlaps
-  symbol  lot_size last_close active
-CROMPTON         1     211.00 ACTIVE
 
 ## signal_log
     symbol signal_date strategy_type    bias  lot_size
-    APOLLO  2026-11-27 SMA_Crossover BULLISH         1
-ASTRAMICRO  2026-11-27 SMA_Crossover BULLISH         1
-BANDHANBNK  2026-11-27 SMA_Crossover BEARISH         1
-       BEL  2026-11-27  RSI_Strategy BULLISH         1
-   COFORGE  2026-11-27 SMA_Crossover BULLISH         1
-    CPPLUS  2026-11-27  RSI_Strategy BULLISH         1
-  CROMPTON  2026-11-27 SMA_Crossover BEARISH         1
-  DCMSRIND  2026-11-27 SMA_Crossover BULLISH         1
-DEEPAKFERT  2026-11-27  RSI_Strategy BULLISH         1
-ENGINERSIN  2026-11-27 SMA_Crossover BULLISH         1
-     GROWW  2026-11-27  RSI_Strategy BULLISH         1
-     GVT&D  2026-11-27 SMA_Crossover BULLISH         1
-   INDOMIM  2026-11-27  RSI_Strategy BULLISH         1
-    NEOGEN  2026-11-27  RSI_Strategy BULLISH         1
-     PTCIL  2026-11-27  RSI_Strategy BULLISH         1
-   RAYMOND  2026-11-27  RSI_Strategy BULLISH         1
-    RECLTD  2026-11-27 SMA_Crossover BEARISH         1
-   SBICARD  2026-11-27 SMA_Crossover BEARISH         1
- SHADOWFAX  2026-11-27  RSI_Strategy BULLISH         1
-     TITAN  2026-11-27 SMA_Crossover BULLISH         1
        ABB  2026-12-01  RSI_Strategy BULLISH         1
    ABSLAMC  2026-12-01 SMA_Crossover BEARISH         1
 ADANIGREEN  2026-12-01  RSI_Strategy BEARISH         1

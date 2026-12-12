@@ -1,4 +1,4 @@
-Generated on: 2026-12-11 10:58:26
+Generated on: 2026-12-12 11:16:53
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
@@ -161,19 +161,3 @@ POWERINDIA  2026-12-01  RSI_Strategy BULLISH 33150.00         1
   TATACHEM  2026-12-01  RSI_Strategy BULLISH   696.85         1
 UTTAMSUGAR  2026-12-01  RSI_Strategy BULLISH   398.70         1
 ICICIPRULI  2026-11-30  RSI_Strategy BULLISH   492.40         1
-    APOLLO  2026-11-27 SMA_Crossover BULLISH   435.50         1
-ASTRAMICRO  2026-11-27 SMA_Crossover BULLISH  1666.90         1
-       BEL  2026-11-27  RSI_Strategy BULLISH   411.45         1
-   COFORGE  2026-11-27 SMA_Crossover BULLISH  2071.00         1
-    CPPLUS  2026-11-27  RSI_Strategy BULLISH  4307.20         1
-  DCMSRIND  2026-11-27 SMA_Crossover BULLISH    59.99         1
-DEEPAKFERT  2026-11-27  RSI_Strategy BULLISH  1446.90         1
-ENGINERSIN  2026-11-27 SMA_Crossover BULLISH   300.75         1
-     GROWW  2026-11-27  RSI_Strategy BULLISH   222.41         1
-     GVT&D  2026-11-27 SMA_Crossover BULLISH  4263.00         1
-   INDOMIM  2026-11-27  RSI_Strategy BULLISH  1342.40         1
-    NEOGEN  2026-11-27  RSI_Strategy BULLISH  2870.90         1
-     PTCIL  2026-11-27  RSI_Strategy BULLISH 25460.00         1
-   RAYMOND  2026-11-27  RSI_Strategy BULLISH  1278.60         1
- SHADOWFAX  2026-11-27  RSI_Strategy BULLISH   312.95         1
-     TITAN  2026-11-27 SMA_Crossover BULLISH  4675.30         1

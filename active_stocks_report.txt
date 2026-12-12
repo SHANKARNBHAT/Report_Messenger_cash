@@ -1,11 +1,11 @@
-Generated on: 2026-12-11 10:58:26
+Generated on: 2026-12-12 11:16:53
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol rvol    close daily_range  atr_14  is_active        trend  action
  CRAFTSMAN 4.55 13606.00     1119.00  449.36          1      Bullish  1.Long
-KARURVYSYA 3.19   325.75       23.50   15.46          1      Bullish  1.Long
+KARURVYSYA 3.18   325.75       23.50   15.46          1      Bullish  1.Long
       CDSL 2.28  1391.20       66.00   43.24          1      Bullish  1.Long
- HINDPETRO 2.11   393.50        9.80    8.44          1      Bullish  1.Long
+ HINDPETRO 2.10   393.50        9.80    8.44          1      Bullish  1.Long
   ONEPOINT 2.00    91.70        6.40    3.77          1      Bullish  1.Long
    TFCILTD 1.94   165.64        7.46    2.54          1      Bullish  1.Long
      PTCIL 1.66 24950.00     1240.00 1147.86          1      Bullish  1.Long
@@ -13,85 +13,84 @@ KARURVYSYA 3.19   325.75       23.50   15.46          1      Bullish  1.Long
     INDIGO 1.56  5820.00      202.50  128.97          1      Bullish  1.Long
 DATAPATTNS 1.54  4693.00      225.00  204.11          1      Bullish  1.Long
  SHADOWFAX 1.49   323.10       17.80   11.27          0      Bullish  1.Long
-   DRREDDY 1.45  1367.80       53.30   33.31          0      Bullish  1.Long
-   MANKIND 1.42  2744.40       56.90   51.13          0      Bullish  1.Long
-     GLAND 1.41  3320.50      130.70   92.74          0      Bullish  1.Long
+     GLAND 1.42  3320.50      130.70   92.74          0      Bullish  1.Long
+   DRREDDY 1.41  1367.80       53.30   33.31          0      Bullish  1.Long
+   MANKIND 1.40  2744.40       56.90   51.13          0      Bullish  1.Long
   FORCEMOT 1.38 24620.00     1220.00  936.00          0      Bullish  1.Long
  TATAELXSI 1.33  3915.00      160.00  155.67          0      Bullish  1.Long
     BIOCON 1.32   406.80       10.75   10.52          0      Bullish  1.Long
-      GAIL 1.29   201.72        4.78    4.70          0      Bullish  1.Long
-  GLENMARK 1.24  3019.60       90.80   86.67          0      Bullish  1.Long
-      BHEL 1.24   433.75       14.80   12.55          0      Bullish  1.Long
+      GAIL 1.23   201.72        4.78    4.70          0      Bullish  1.Long
+      BHEL 1.23   433.75       14.80   12.55          0      Bullish  1.Long
+  GLENMARK 1.22  3019.60       90.80   86.67          0      Bullish  1.Long
 KALYANKJIL 1.21   689.40       41.50   29.87          0      Bullish  1.Long
-BAJAJ-AUTO 1.18 10450.00      334.00  274.79          0      Bullish  1.Long
-PIDILITIND 1.15  1638.00       56.50   38.44          0      Bullish  1.Long
-  AXISBANK 1.15  1467.50       54.10   37.45          0      Bullish  1.Long
-  TVSMOTOR 1.14  4480.00      221.10  124.13          0      Bullish  1.Long
-     TITAN 1.10  4811.80      136.00  119.56          0      Bullish  1.Long
+BAJAJ-AUTO 1.16 10450.00      334.00  274.79          0      Bullish  1.Long
+  AXISBANK 1.14  1467.50       54.10   37.45          0      Bullish  1.Long
+PIDILITIND 1.13  1638.00       56.50   38.44          0      Bullish  1.Long
+  TVSMOTOR 1.13  4480.00      221.10  124.13          0      Bullish  1.Long
+     TITAN 1.08  4811.80      136.00  119.56          0      Bullish  1.Long
 AARTIPHARM 1.03  1184.80       47.60   47.29          0      Bullish  1.Long
     MARICO 1.03   952.80       22.20   18.01          0      Bullish  1.Long
    SANSERA 1.02  5404.10      183.00  174.70          0      Bullish  1.Long
+   LIQUID1 1.00  1136.71        5.75    3.30          0      Bullish  1.Long
     SWIGGY 5.91   217.23       28.22   10.86          1      Bearish 2.Short
-     PIIND 4.88  1348.10      233.10   60.50          1      Bearish 2.Short
+     PIIND 4.87  1348.10      233.10   60.50          1      Bearish 2.Short
        AYE 2.10   131.74        8.53    4.30          1      Bearish 2.Short
 CHENNPETRO 2.03  1174.80       73.00   45.95          1      Bearish 2.Short
-      TMPV 1.80   266.65       16.05    7.10          1      Bearish 2.Short
+      TMPV 1.78   266.65       16.05    7.10          1      Bearish 2.Short
    JPPOWER 1.58    12.52        0.34    0.26          1      Bearish 2.Short
 UJJIVANSFB 1.54    52.40        2.98    2.18          1      Bearish 2.Short
-  JUBLFOOD 1.47   415.00       15.00   10.48          0      Bearish 2.Short
+  JUBLFOOD 1.46   415.00       15.00   10.48          0      Bearish 2.Short
       MRPL 1.21   156.09        5.35    3.95          0      Bearish 2.Short
   INOXWIND 1.17    50.41        2.39    1.71          0      Bearish 2.Short
-PREMIERENE 1.17   815.50       22.00   21.24          0      Bearish 2.Short
+PREMIERENE 1.16   815.50       22.00   21.24          0      Bearish 2.Short
     PFOCUS 1.12   242.79       15.90   14.28          0      Bearish 2.Short
  NTPCGREEN 1.01    81.20        1.76    1.10          0      Bearish 2.Short
  SYMBIOTEC 6.13  1641.80      150.00   65.73          1 Undetermined 3.Watch
- PATANJALI 5.26   333.50       74.65   14.30          1 Undetermined 3.Watch
-  CROMPTON 2.39   202.72       13.99    7.35          1 Undetermined 3.Watch
+ PATANJALI 5.25   333.50       74.65   14.30          1 Undetermined 3.Watch
+  CROMPTON 2.38   202.72       13.99    7.35          1 Undetermined 3.Watch
    EMUDHRA 2.37   557.95       34.65   24.18          1 Undetermined 3.Watch
-      BPCL 2.07   305.00       11.75    7.09          1 Undetermined 3.Watch
+      BPCL 2.05   305.00       11.75    7.09          1 Undetermined 3.Watch
 DHOOTTRANS 2.02  1785.00       84.00   66.14          1 Undetermined 3.Watch
  EDELWEISS 1.97   120.47        7.34    4.17          1 Undetermined 3.Watch
 PCJEWELLER 1.86    13.86        1.13    0.65          1 Undetermined 3.Watch
  GUJENERGY 1.69   234.65       10.42    7.32          1 Undetermined 3.Watch
-GMRAIRPORT 1.60    96.32        4.65    2.92          1 Undetermined 3.Watch
+GMRAIRPORT 1.59    96.32        4.65    2.92          1 Undetermined 3.Watch
      TATVA 1.57  1666.30       97.00   69.82          1 Undetermined 3.Watch
-LLOYDSENGG 1.50    79.84        3.83    3.01          1 Undetermined 3.Watch
-      HFCL 1.40   182.55        9.99    9.00          0 Undetermined 3.Watch
+LLOYDSENGG 1.51    79.84        3.83    3.01          1 Undetermined 3.Watch
+      HFCL 1.41   182.55        9.99    9.00          0 Undetermined 3.Watch
  SHILPAMED 1.30   895.90       45.10   39.76          0 Undetermined 3.Watch
-      NTPC 1.29   318.20        9.60    8.03          0 Undetermined 3.Watch
    SKYGOLD 1.27   886.80       50.85   50.14          0 Undetermined 3.Watch
+      NTPC 1.24   318.20        9.60    8.03          0 Undetermined 3.Watch
 BANDHANBNK 1.17   157.51        5.11    4.86          0 Undetermined 3.Watch
-      ONGC 1.07   219.29        3.46    3.28          0 Undetermined 3.Watch
+      ONGC 1.06   219.29        3.46    3.28          0 Undetermined 3.Watch
     MOLBIO 1.06  1473.60      110.90   66.44          0 Undetermined 3.Watch
   HINDZINC 1.04   540.95       20.95   14.09          0 Undetermined 3.Watch
-      SAIL 3.62   156.90        2.83    4.01          1      Bearish  4.Wait
+      SAIL 3.60   156.90        2.83    4.01          1      Bearish  4.Wait
   JSWINFRA 2.08   331.85       11.75   12.07          1      Bullish  4.Wait
 SUPREMEIND 1.98  3053.00       46.00   74.67          1      Bearish  4.Wait
-   MPHASIS 1.89  2401.00       62.60   86.00          1      Bullish  4.Wait
+LIQUIDBETF 1.87  1112.47        0.02    1.00          1      Bullish  4.Wait
+   MPHASIS 1.84  2401.00       62.60   86.00          1      Bullish  4.Wait
 FEDERALBNK 1.82   345.90        9.65   10.52          1      Bullish  4.Wait
-   RBLBANK 1.69   416.00        8.95   12.26          1      Bullish  4.Wait
+   RBLBANK 1.68   416.00        8.95   12.26          1      Bullish  4.Wait
   ADANIENT 1.68  2475.40       50.90   70.36          1      Bearish  4.Wait
    SAILIFE 1.59  2014.20       46.10   56.17          1      Bullish  4.Wait
- BANKINDIA 1.57   179.10        3.97    6.26          1      Bullish  4.Wait
-     GVT&D 1.57  4156.00      110.00  154.40          1 Undetermined  4.Wait
-      INFY 1.53  1204.00       18.20   37.86          1      Bullish  4.Wait
-LIQUIDBETF 1.49  1112.47        0.02    1.00          0      Bullish  4.Wait
+     GVT&D 1.55  4156.00      110.00  154.40          1 Undetermined  4.Wait
+      INFY 1.52  1204.00       18.20   37.86          1      Bullish  4.Wait
        VMM 1.48    83.03        1.49    2.90          0      Bearish  4.Wait
     CONCOR 1.36   404.55        7.30    9.39          0      Bearish  4.Wait
-MUTHOOTFIN 1.35  2491.00       49.10   78.46          0      Bearish  4.Wait
 ULTRACEMCO 1.35 12200.00      225.00  266.64          0      Bullish  4.Wait
+MUTHOOTFIN 1.34  2491.00       49.10   78.46          0      Bearish  4.Wait
 JINDALSTEL 1.31  1109.00       21.80   27.56          0 Undetermined  4.Wait
-       IOC 1.25   146.87        3.08    3.09          0      Bullish  4.Wait
 HDFCSILVER 1.25   144.42        3.73    5.27          0 Undetermined  4.Wait
-      NHPC 1.21    77.06        1.63    1.79          0      Bullish  4.Wait
- ZYDUSLIFE 1.20  1254.90       19.10   31.83          0      Bullish  4.Wait
+       IOC 1.21   146.87        3.08    3.09          0      Bullish  4.Wait
       RAIN 1.20   159.70        3.58    5.99          0      Bearish  4.Wait
+ ZYDUSLIFE 1.20  1254.90       19.10   31.83          0      Bullish  4.Wait
+      NHPC 1.19    77.06        1.63    1.79          0      Bullish  4.Wait
 SHREEJISPG 1.13   923.45       10.85   14.90          0      Bullish  4.Wait
       JSFB 1.10   392.15        6.60   12.05          0      Bearish  4.Wait
-NAVINFLUOR 1.10 11406.00      295.00  331.04          0      Bullish  4.Wait
+NAVINFLUOR 1.07 11406.00      295.00  331.04          0      Bullish  4.Wait
   JKCEMENT 1.05  5031.50       98.00  140.71          0 Undetermined  4.Wait
    TATSILV 1.02    14.73        0.42    0.55          0      Bearish  4.Wait
    MANINDS 1.02   659.25       24.45   29.60          0 Undetermined  4.Wait
   AEROFLEX 1.02   469.40       15.95   17.21          0 Undetermined  4.Wait
    PAISALO 1.01    73.62        1.63    2.34          0 Undetermined  4.Wait
-  BOSCHLTD 1.01 56900.00      965.00 1347.86          0      Bullish  4.Wait
