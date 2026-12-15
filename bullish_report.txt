@@ -1,22 +1,31 @@
-Generated on: 2026-12-15 08:40:38
+Generated on: 2026-12-15 10:50:16
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
    BELRISE  2026-12-15 SMA_Crossover BULLISH   242.19         1
 BHARATFORG  2026-12-15  RSI_Strategy BULLISH  1983.60         1
       BHEL  2026-12-15 SMA_Crossover BULLISH   434.25         1
+     DIXON  2026-12-15 SMA_Crossover BULLISH 12605.00         1
    HCLTECH  2026-12-15  RSI_Strategy BULLISH  1531.10         1
   HDFCLIFE  2026-12-15  RSI_Strategy BULLISH   610.70         1
 HEROMOTOCO  2026-12-15 SMA_Crossover BULLISH  5353.50         1
+     IXIGO  2026-12-15 SMA_Crossover BULLISH   171.60         1
+KALYANKJIL  2026-12-15  RSI_Strategy BULLISH   706.50         1
+LALPATHLAB  2026-12-15 SMA_Crossover BULLISH  2042.40         1
+  LENSKART  2026-12-15 SMA_Crossover BULLISH   727.45         1
         LT  2026-12-15  RSI_Strategy BULLISH  4241.10         1
       LTTS  2026-12-15  RSI_Strategy BULLISH  4467.70         1
     MARICO  2026-12-15  RSI_Strategy BULLISH   953.20         1
     MARUTI  2026-12-15  RSI_Strategy BULLISH 13699.00         1
+    NAUKRI  2026-12-15  RSI_Strategy BULLISH  1300.00         1
+PERSISTENT  2026-12-15  RSI_Strategy BULLISH  6406.50         1
+      PGEL  2026-12-15 SMA_Crossover BULLISH   570.00         1
 POONAWALLA  2026-12-15  RSI_Strategy BULLISH   525.00         1
   SAGILITY  2026-12-15 SMA_Crossover BULLISH    44.54         1
        SRF  2026-12-15  RSI_Strategy BULLISH  2669.70         1
        TCS  2026-12-15  RSI_Strategy BULLISH  2654.40         1
      TECHM  2026-12-15  RSI_Strategy BULLISH   965.15         1
+  TVSMOTOR  2026-12-15 SMA_Crossover BULLISH  4475.20         1
 ASIANPAINT  2026-12-11 SMA_Crossover BULLISH  2616.60         1
 AUROPHARMA  2026-12-11  RSI_Strategy BULLISH  1901.20         1
 BAJAJ-AUTO  2026-12-11 SMA_Crossover BULLISH 10450.00         1

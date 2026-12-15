@@ -1,4 +1,4 @@
-Generated on: 2026-12-15 08:40:38
+Generated on: 2026-12-15 10:50:17
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
 ## bullish_overlaps
@@ -9,13 +9,13 @@ Generated on: 2026-12-15 08:40:38
   HDFCLIFE         1     591.85      -
        IOC         1     147.70      -
        LMW         1   17830.00      -
-        LT         1    4160.00      -
+        LT         1    4160.00 ACTIVE
        LTM         1    4260.80      -
        M&M         1    3480.00      -
 PHOENIXLTD         1    2273.00      -
 POONAWALLA         1     520.80      -
 TATACONSUM         1    1125.80      -
-     TECHM         1     913.90      -
+     TECHM         1     913.90 ACTIVE
  ZYDUSLIFE         1    1205.80      -
 
 ## bearish_overlaps
@@ -249,3 +249,15 @@ POONAWALLA  2026-12-15  RSI_Strategy BULLISH         1
        SRF  2026-12-15  RSI_Strategy BULLISH         1
        TCS  2026-12-15  RSI_Strategy BULLISH         1
      TECHM  2026-12-15  RSI_Strategy BULLISH         1
+     DIXON  2026-12-15 SMA_Crossover BULLISH         1
+  GALLANTT  2026-12-15 SMA_Crossover BEARISH         1
+     IXIGO  2026-12-15 SMA_Crossover BULLISH         1
+  JSWINFRA  2026-12-15  RSI_Strategy BEARISH         1
+KALYANKJIL  2026-12-15  RSI_Strategy BULLISH         1
+LALPATHLAB  2026-12-15 SMA_Crossover BULLISH         1
+  LENSKART  2026-12-15 SMA_Crossover BULLISH         1
+    NAUKRI  2026-12-15  RSI_Strategy BULLISH         1
+PERSISTENT  2026-12-15  RSI_Strategy BULLISH         1
+      PGEL  2026-12-15 SMA_Crossover BULLISH         1
+  TVSMOTOR  2026-12-15 SMA_Crossover BULLISH         1
+       UPL  2026-12-15  RSI_Strategy BEARISH         1
