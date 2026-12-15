@@ -1,7 +1,8 @@
-Generated on: 2026-12-12 11:16:53
+Generated on: 2026-12-15 08:40:38
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias   close  lot_size
+   MAZDOCK  2026-12-15 SMA_Crossover BEARISH 1887.70         1
   GOLDBEES  2026-12-11 SMA_Crossover BEARISH  104.37         1
   GOLDIETF  2026-12-11 SMA_Crossover BEARISH  108.26         1
       HEXT  2026-12-11 SMA_Crossover BEARISH  487.65         1
