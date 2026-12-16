@@ -1,50 +1,28 @@
-Generated on: 2026-12-15 10:50:17
+Generated on: 2026-12-16 11:56:38
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
 ## bullish_overlaps
     symbol  lot_size last_close active
    ASTERDM         1     772.95 ACTIVE
-   DRREDDY         1    1378.30      -
+   DRREDDY         1    1405.00      -
    HCLTECH         1    1438.80      -
   HDFCLIFE         1     591.85      -
        IOC         1     147.70      -
-       LMW         1   17830.00      -
+       LMW         1   17830.00 ACTIVE
         LT         1    4160.00 ACTIVE
        LTM         1    4260.80      -
        M&M         1    3480.00      -
 PHOENIXLTD         1    2273.00      -
-POONAWALLA         1     520.80      -
+POONAWALLA         1     508.10      -
+   PVRINOX         1    1721.90 ACTIVE
 TATACONSUM         1    1125.80      -
-     TECHM         1     913.90 ACTIVE
+     TECHM         1     913.90      -
  ZYDUSLIFE         1    1205.80      -
 
 ## bearish_overlaps
 
 ## signal_log
     symbol signal_date strategy_type    bias  lot_size
-       ABB  2026-12-01  RSI_Strategy BULLISH         1
-   ABSLAMC  2026-12-01 SMA_Crossover BEARISH         1
-ADANIGREEN  2026-12-01  RSI_Strategy BEARISH         1
-      BBOX  2026-12-01  RSI_Strategy BULLISH         1
-   DRREDDY  2026-12-01  RSI_Strategy BULLISH         1
-    GESHIP  2026-12-01  RSI_Strategy BULLISH         1
-   HDFCAMC  2026-12-01 SMA_Crossover BULLISH         1
-JAYNECOIND  2026-12-01 SMA_Crossover BEARISH         1
-  JYOTICNC  2026-12-01  RSI_Strategy BULLISH         1
-KALYANKJIL  2026-12-01  RSI_Strategy BULLISH         1
- LICHSGFIN  2026-12-01  RSI_Strategy BULLISH         1
-   MPHASIS  2026-12-01 SMA_Crossover BULLISH         1
-      NMDC  2026-12-01 SMA_Crossover BEARISH         1
-       OIL  2026-12-01 SMA_Crossover BEARISH         1
-POONAWALLA  2026-12-01  RSI_Strategy BULLISH         1
-POWERINDIA  2026-12-01  RSI_Strategy BULLISH         1
- PPLPHARMA  2026-12-01  RSI_Strategy BULLISH         1
-   RKFORGE  2026-12-01  RSI_Strategy BULLISH         1
-   SEDEMAC  2026-12-01  RSI_Strategy BULLISH         1
- SHADOWFAX  2026-12-01  RSI_Strategy BULLISH         1
-   SKYGOLD  2026-12-01 SMA_Crossover BULLISH         1
-  TATACHEM  2026-12-01  RSI_Strategy BULLISH         1
-UTTAMSUGAR  2026-12-01  RSI_Strategy BULLISH         1
   ANANTRAJ  2026-12-02 SMA_Crossover BEARISH         1
 BHARATFORG  2026-12-02 SMA_Crossover BEARISH         1
      ENRIN  2026-12-02  RSI_Strategy BULLISH         1
@@ -261,3 +239,20 @@ PERSISTENT  2026-12-15  RSI_Strategy BULLISH         1
       PGEL  2026-12-15 SMA_Crossover BULLISH         1
   TVSMOTOR  2026-12-15 SMA_Crossover BULLISH         1
        UPL  2026-12-15  RSI_Strategy BEARISH         1
+   ACUTAAS  2026-12-16  RSI_Strategy BULLISH         1
+    AETHER  2026-12-16  RSI_Strategy BULLISH         1
+      BBOX  2026-12-16  RSI_Strategy BULLISH         1
+ CREDITACC  2026-12-16 SMA_Crossover BEARISH         1
+DATAPATTNS  2026-12-16  RSI_Strategy BULLISH         1
+    FORTIS  2026-12-16  RSI_Strategy BULLISH         1
+      HSCL  2026-12-16 SMA_Crossover BEARISH         1
+  JUBLFOOD  2026-12-16 SMA_Crossover BEARISH         1
+LIQUIDBEES  2026-12-16 SMA_Crossover BEARISH         1
+   MAZDOCK  2026-12-16 SMA_Crossover BEARISH         1
+    MEESHO  2026-12-16 SMA_Crossover BULLISH         1
+     PARAS  2026-12-16  RSI_Strategy BULLISH         1
+     PTCIL  2026-12-16 SMA_Crossover BULLISH         1
+   PVRINOX  2026-12-16 SMA_Crossover BULLISH         1
+   PVRINOX  2026-12-16  RSI_Strategy BULLISH         1
+  RELIANCE  2026-12-16  RSI_Strategy BEARISH         1
+      TMPV  2026-12-16 SMA_Crossover BEARISH         1
