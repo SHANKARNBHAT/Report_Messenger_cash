@@ -1,7 +1,41 @@
-Generated on: 2026-12-17 17:14:05
+Generated on: 2026-12-18 16:47:10
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
+  AEGISLOG  2026-12-18  RSI_Strategy BULLISH  1468.60         1
+BAJAJFINSV  2026-12-18 SMA_Crossover BULLISH  1860.10         1
+ BANKINDIA  2026-12-18 SMA_Crossover BULLISH   171.99         1
+      BBOX  2026-12-18  RSI_Strategy BULLISH  1101.55         1
+       BSE  2026-12-18 SMA_Crossover BULLISH  4317.10         1
+       BSE  2026-12-18  RSI_Strategy BULLISH  4317.10         1
+     CANBK  2026-12-18 SMA_Crossover BULLISH   129.55         1
+      CGCL  2026-12-18  RSI_Strategy BULLISH   257.74         1
+ENGINERSIN  2026-12-18 SMA_Crossover BULLISH   303.40         1
+   FRACTAL  2026-12-18  RSI_Strategy BULLISH   859.50         1
+    GRASIM  2026-12-18 SMA_Crossover BULLISH  3136.80         1
+HEROMOTOCO  2026-12-18 SMA_Crossover BULLISH  5338.00         1
+HINDUNILVR  2026-12-18  RSI_Strategy BULLISH  2177.60         1
+   INDIANB  2026-12-18 SMA_Crossover BULLISH   927.35         1
+INDUSINDBK  2026-12-18  RSI_Strategy BULLISH  1015.45         1
+       ITC  2026-12-18  RSI_Strategy BULLISH   305.00         1
+  JSWSTEEL  2026-12-18 SMA_Crossover BULLISH  1325.40         1
+  JYOTICNC  2026-12-18  RSI_Strategy BULLISH  1179.20         1
+      KMEW  2026-12-18 SMA_Crossover BULLISH   710.95         1
+ LICHSGFIN  2026-12-18 SMA_Crossover BULLISH   569.90         1
+    MEESHO  2026-12-18  RSI_Strategy BULLISH   269.65         1
+ NIFTYBEES  2026-12-18  RSI_Strategy BULLISH   294.23         1
+     NYKAA  2026-12-18  RSI_Strategy BULLISH   385.00         1
+PERSISTENT  2026-12-18 SMA_Crossover BULLISH  6429.00         1
+    QPOWER  2026-12-18  RSI_Strategy BULLISH  1743.90         1
+   RBLBANK  2026-12-18  RSI_Strategy BULLISH   418.25         1
+      SBCL  2026-12-18  RSI_Strategy BULLISH  1259.90         1
+  SBIFUNDS  2026-12-18  RSI_Strategy BULLISH   548.90         1
+SHREEJISPG  2026-12-18  RSI_Strategy BULLISH   958.30         1
+   TATACAP  2026-12-18 SMA_Crossover BULLISH   343.45         1
+TATACONSUM  2026-12-18  RSI_Strategy BULLISH  1166.20         1
+  TEMPSENS  2026-12-18  RSI_Strategy BULLISH   591.75         1
+      TMCV  2026-12-18 SMA_Crossover BULLISH   425.95         1
+WOCKPHARMA  2026-12-18 SMA_Crossover BULLISH  2370.40         1
     360ONE  2026-12-17  RSI_Strategy BULLISH  1263.00         1
        ABB  2026-12-17  RSI_Strategy BULLISH  7540.00         1
 ANANDRATHI  2026-12-17 SMA_Crossover BULLISH  2505.00         1
@@ -174,24 +208,3 @@ PNBHOUSING  2026-12-04 SMA_Crossover BULLISH  1162.80         1
       TMCV  2026-12-04 SMA_Crossover BULLISH   433.55         1
 UTTAMSUGAR  2026-12-04  RSI_Strategy BULLISH   405.10         1
      WIPRO  2026-12-04 SMA_Crossover BULLISH   195.49         1
-ADANIPORTS  2026-12-03 SMA_Crossover BULLISH  1921.90         1
-ADANIPOWER  2026-12-03 SMA_Crossover BULLISH   200.00         1
-   ASTERDM  2026-12-03 SMA_Crossover BULLISH   772.95         1
-AUROPHARMA  2026-12-03  RSI_Strategy BULLISH  1878.40         1
-      BBOX  2026-12-03  RSI_Strategy BULLISH   944.35         1
-     CIPLA  2026-12-03  RSI_Strategy BULLISH  1464.00         1
-    CPPLUS  2026-12-03  RSI_Strategy BULLISH  4329.90         1
- DELTACORP  2026-12-03 SMA_Crossover BULLISH    77.00         1
-   DRREDDY  2026-12-03 SMA_Crossover BULLISH  1405.00         1
-   DRREDDY  2026-12-03  RSI_Strategy BULLISH  1405.00         1
-    FORTIS  2026-12-03  RSI_Strategy BULLISH   872.75         1
-       FSL  2026-12-03 SMA_Crossover BULLISH   287.65         1
-      GAIL  2026-12-03  RSI_Strategy BULLISH   189.96         1
-  LGEINDIA  2026-12-03 SMA_Crossover BULLISH  1755.20         1
-       LMW  2026-12-03 SMA_Crossover BULLISH 17830.00         1
-    SHAILY  2026-12-03  RSI_Strategy BULLISH  3457.30         1
-TATACONSUM  2026-12-03 SMA_Crossover BULLISH  1125.80         1
- TIPSMUSIC  2026-12-03 SMA_Crossover BULLISH   802.25         1
-    VOLTAS  2026-12-03  RSI_Strategy BULLISH  1214.30         1
-ZENSARTECH  2026-12-03 SMA_Crossover BULLISH   551.40         1
- ZYDUSLIFE  2026-12-03 SMA_Crossover BULLISH  1205.80         1

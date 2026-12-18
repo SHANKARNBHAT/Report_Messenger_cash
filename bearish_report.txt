@@ -1,7 +1,9 @@
-Generated on: 2026-12-17 17:14:05
+Generated on: 2026-12-18 16:47:10
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias   close  lot_size
+      HSCL  2026-12-18 SMA_Crossover BEARISH  571.35         1
+   THERMAX  2026-12-18 SMA_Crossover BEARISH 2693.10         1
       HFCL  2026-12-17 SMA_Crossover BEARISH  176.66         1
  CREDITACC  2026-12-16 SMA_Crossover BEARISH  967.05         1
       HSCL  2026-12-16 SMA_Crossover BEARISH  571.55         1
@@ -48,8 +50,3 @@ BHARATFORG  2026-12-04 SMA_Crossover BEARISH 1804.00         1
    THERMAX  2026-12-04 SMA_Crossover BEARISH 2746.90         1
    TIINDIA  2026-12-04 SMA_Crossover BEARISH 2253.40         1
  WAAREERTL  2026-12-04 SMA_Crossover BEARISH  729.15         1
-   ABSLAMC  2026-12-03 SMA_Crossover BEARISH  907.00         1
-  CROMPTON  2026-12-03  RSI_Strategy BEARISH  193.57         1
-KARURVYSYA  2026-12-03  RSI_Strategy BEARISH  332.00         1
-    SWIGGY  2026-12-03 SMA_Crossover BEARISH  181.76         1
-   YESBANK  2026-12-03 SMA_Crossover BEARISH   17.40         1
