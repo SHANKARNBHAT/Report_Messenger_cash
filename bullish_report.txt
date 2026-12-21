@@ -1,4 +1,4 @@
-Generated on: 2026-12-18 16:47:10
+Generated on: 2026-12-21 20:15:32
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
@@ -187,24 +187,3 @@ PHOENIXLTD  2026-12-08 SMA_Crossover BULLISH  2273.00         1
 TATACONSUM  2026-12-08  RSI_Strategy BULLISH  1154.80         1
      TITAN  2026-12-08 SMA_Crossover BULLISH  4828.70         1
     VOLTAS  2026-12-08  RSI_Strategy BULLISH  1251.00         1
-    360ONE  2026-12-04  RSI_Strategy BULLISH  1220.00         1
-  AEGISLOG  2026-12-04  RSI_Strategy BULLISH  1399.50         1
-      CAMS  2026-12-04 SMA_Crossover BULLISH   734.60         1
-   HCLTECH  2026-12-04 SMA_Crossover BULLISH  1438.80         1
-     IREDA  2026-12-04 SMA_Crossover BULLISH   124.54         1
-       ITC  2026-12-04  RSI_Strategy BULLISH   302.15         1
-     KROSS  2026-12-04 SMA_Crossover BULLISH   283.60         1
- LICHSGFIN  2026-12-04  RSI_Strategy BULLISH   604.00         1
-      LICI  2026-12-04 SMA_Crossover BULLISH   405.00         1
-       LMW  2026-12-04  RSI_Strategy BULLISH 18105.00         1
-       LTM  2026-12-04 SMA_Crossover BULLISH  4260.80         1
-PNBHOUSING  2026-12-04 SMA_Crossover BULLISH  1162.80         1
-   RBLBANK  2026-12-04  RSI_Strategy BULLISH   408.90         1
-  SAGILITY  2026-12-04 SMA_Crossover BULLISH    45.10         1
-      SBCL  2026-12-04  RSI_Strategy BULLISH  1181.20         1
-      SBIN  2026-12-04  RSI_Strategy BULLISH  1126.90         1
-  TATACHEM  2026-12-04  RSI_Strategy BULLISH   709.10         1
-     TECHM  2026-12-04 SMA_Crossover BULLISH   913.90         1
-      TMCV  2026-12-04 SMA_Crossover BULLISH   433.55         1
-UTTAMSUGAR  2026-12-04  RSI_Strategy BULLISH   405.10         1
-     WIPRO  2026-12-04 SMA_Crossover BULLISH   195.49         1
