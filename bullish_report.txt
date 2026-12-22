@@ -1,7 +1,15 @@
-Generated on: 2026-12-21 20:15:32
+Generated on: 2026-12-22 17:59:05
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
+    AVALON  2026-12-22  RSI_Strategy BULLISH  2346.80         1
+IDFCFIRSTB  2026-12-22 SMA_Crossover BULLISH    81.00         1
+       IOC  2026-12-22 SMA_Crossover BULLISH   145.09         1
+KALYANKJIL  2026-12-22 SMA_Crossover BULLISH   701.00         1
+      LICI  2026-12-22 SMA_Crossover BULLISH   410.50         1
+      NHPC  2026-12-22 SMA_Crossover BULLISH    77.10         1
+  PETRONET  2026-12-22 SMA_Crossover BULLISH   337.50         1
+     PTCIL  2026-12-22  RSI_Strategy BULLISH 27240.00         1
   AEGISLOG  2026-12-18  RSI_Strategy BULLISH  1468.60         1
 BAJAJFINSV  2026-12-18 SMA_Crossover BULLISH  1860.10         1
  BANKINDIA  2026-12-18 SMA_Crossover BULLISH   171.99         1

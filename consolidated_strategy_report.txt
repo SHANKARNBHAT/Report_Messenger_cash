@@ -1,4 +1,4 @@
-Generated on: 2026-12-21 20:15:32
+Generated on: 2026-12-22 17:59:05
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
 ## bullish_overlaps
@@ -11,14 +11,16 @@ ANANDRATHI         1    2505.00      -
 INDUSINDBK         1     937.50      -
        IOC         1     147.70      -
        ITC         1     305.50      -
+KALYANKJIL         1     706.50      -
         LT         1    4160.00      -
        M&M         1    3480.00      -
     MEESHO         1     261.90      -
 PERSISTENT         1    6406.50      -
 PHOENIXLTD         1    2273.00      -
 POONAWALLA         1     508.10      -
+     PTCIL         1   24950.00      -
    PVRINOX         1    1721.90      -
-SHREEJISPG         1     916.75      -
+SHREEJISPG         1     916.75 ACTIVE
 
 ## bearish_overlaps
 
@@ -251,3 +253,23 @@ TATACONSUM  2026-12-18  RSI_Strategy BULLISH         1
    THERMAX  2026-12-18 SMA_Crossover BEARISH         1
       TMCV  2026-12-18 SMA_Crossover BULLISH         1
 WOCKPHARMA  2026-12-18 SMA_Crossover BULLISH         1
+    AVALON  2026-12-22  RSI_Strategy BULLISH         1
+      CGCL  2026-12-22 SMA_Crossover BEARISH         1
+   CGPOWER  2026-12-22 SMA_Crossover BEARISH         1
+CUMMINSIND  2026-12-22 SMA_Crossover BEARISH         1
+      EMIL  2026-12-22 SMA_Crossover BEARISH         1
+      HEXT  2026-12-22 SMA_Crossover BEARISH         1
+IDFCFIRSTB  2026-12-22 SMA_Crossover BULLISH         1
+       IOC  2026-12-22 SMA_Crossover BULLISH         1
+  JUBLFOOD  2026-12-22 SMA_Crossover BEARISH         1
+KALYANKJIL  2026-12-22 SMA_Crossover BULLISH         1
+ LICHSGFIN  2026-12-22  RSI_Strategy BEARISH         1
+      LICI  2026-12-22 SMA_Crossover BULLISH         1
+  MAHABANK  2026-12-22  RSI_Strategy BEARISH         1
+NATIONALUM  2026-12-22 SMA_Crossover BEARISH         1
+      NHPC  2026-12-22 SMA_Crossover BULLISH         1
+  PETRONET  2026-12-22 SMA_Crossover BULLISH         1
+PNBHOUSING  2026-12-22  RSI_Strategy BEARISH         1
+     PTCIL  2026-12-22  RSI_Strategy BULLISH         1
+SAMMAANCAP  2026-12-22 SMA_Crossover BEARISH         1
+     TANLA  2026-12-22  RSI_Strategy BEARISH         1
