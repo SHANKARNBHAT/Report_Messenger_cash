@@ -1,7 +1,33 @@
-Generated on: 2026-12-22 17:59:05
+Generated on: 2026-12-23 17:54:49
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
     symbol signal_date strategy_type    bias    close  lot_size
+       ABB  2026-12-23  RSI_Strategy BULLISH  7573.00         1
+BAJFINANCE  2026-12-23 SMA_Crossover BULLISH  1087.00         1
+  BOSCHLTD  2026-12-23 SMA_Crossover BULLISH  3270.00         1
+  BOSCHLTD  2026-12-23  RSI_Strategy BULLISH  3270.00         1
+     CIPLA  2026-12-23  RSI_Strategy BULLISH  1564.50         1
+    CPPLUS  2026-12-23 SMA_Crossover BULLISH  4434.00         1
+ CYIENTDLM  2026-12-23  RSI_Strategy BULLISH   962.75         1
+    FORTIS  2026-12-23  RSI_Strategy BULLISH   906.00         1
+     GROWW  2026-12-23  RSI_Strategy BULLISH   242.68         1
+HINDUNILVR  2026-12-23 SMA_Crossover BULLISH  2189.00         1
+HINDUNILVR  2026-12-23  RSI_Strategy BULLISH  2189.00         1
+       ITC  2026-12-23 SMA_Crossover BULLISH   303.90         1
+  JYOTICNC  2026-12-23  RSI_Strategy BULLISH  1188.90         1
+      KMEW  2026-12-23  RSI_Strategy BULLISH   749.85         1
+       M&M  2026-12-23  RSI_Strategy BULLISH  3504.60         1
+    MARICO  2026-12-23  RSI_Strategy BULLISH   961.15         1
+NEULANDLAB  2026-12-23  RSI_Strategy BULLISH 23865.00         1
+PHOENIXLTD  2026-12-23 SMA_Crossover BULLISH  2300.00         1
+PIDILITIND  2026-12-23 SMA_Crossover BULLISH  1602.90         1
+POONAWALLA  2026-12-23  RSI_Strategy BULLISH   541.15         1
+   RBLBANK  2026-12-23 SMA_Crossover BULLISH   409.40         1
+      SBCL  2026-12-23 SMA_Crossover BULLISH  1165.40         1
+ SHADOWFAX  2026-12-23 SMA_Crossover BULLISH   323.50         1
+TATACONSUM  2026-12-23 SMA_Crossover BULLISH  1159.70         1
+ TIPSMUSIC  2026-12-23 SMA_Crossover BULLISH   774.40         1
+ULTRACEMCO  2026-12-23 SMA_Crossover BULLISH 11930.00         1
     AVALON  2026-12-22  RSI_Strategy BULLISH  2346.80         1
 IDFCFIRSTB  2026-12-22 SMA_Crossover BULLISH    81.00         1
        IOC  2026-12-22 SMA_Crossover BULLISH   145.09         1
@@ -170,28 +196,3 @@ LIQUIDBEES  2026-12-09 SMA_Crossover BULLISH  1000.00         1
  SYMBIOTEC  2026-12-09  RSI_Strategy BULLISH  1562.40         1
   TATACHEM  2026-12-09  RSI_Strategy BULLISH   700.95         1
  TATAELXSI  2026-12-09  RSI_Strategy BULLISH  4180.00         1
-ASIANPAINT  2026-12-08 SMA_Crossover BULLISH  2599.60         1
-ASTRAMICRO  2026-12-08 SMA_Crossover BULLISH  1710.60         1
-ATHERENERG  2026-12-08  RSI_Strategy BULLISH  2032.90         1
-BHARATFORG  2026-12-08  RSI_Strategy BULLISH  1967.20         1
-    BIOCON  2026-12-08  RSI_Strategy BULLISH   389.80         1
-    CPPLUS  2026-12-08  RSI_Strategy BULLISH  4524.60         1
-DATAPATTNS  2026-12-08  RSI_Strategy BULLISH  4812.00         1
-    FORTIS  2026-12-08  RSI_Strategy BULLISH   885.80         1
-    GRASIM  2026-12-08 SMA_Crossover BULLISH  3119.10         1
-HEROMOTOCO  2026-12-08 SMA_Crossover BULLISH  5575.00         1
- HINDPETRO  2026-12-08 SMA_Crossover BULLISH   388.00         1
-   ICICIGI  2026-12-08 SMA_Crossover BULLISH  1711.70         1
-    INDIGO  2026-12-08  RSI_Strategy BULLISH  5675.00         1
-INDUSINDBK  2026-12-08 SMA_Crossover BULLISH   937.50         1
-       IOC  2026-12-08 SMA_Crossover BULLISH   147.70         1
-JAYNECOIND  2026-12-08  RSI_Strategy BULLISH    98.50         1
-JINDALSTEL  2026-12-08 SMA_Crossover BULLISH  1151.90         1
-       LMW  2026-12-08  RSI_Strategy BULLISH 18454.00         1
-        LT  2026-12-08 SMA_Crossover BULLISH  4160.00         1
-       LTM  2026-12-08  RSI_Strategy BULLISH  4546.80         1
-      PGEL  2026-12-08 SMA_Crossover BULLISH   578.50         1
-PHOENIXLTD  2026-12-08 SMA_Crossover BULLISH  2273.00         1
-TATACONSUM  2026-12-08  RSI_Strategy BULLISH  1154.80         1
-     TITAN  2026-12-08 SMA_Crossover BULLISH  4828.70         1
-    VOLTAS  2026-12-08  RSI_Strategy BULLISH  1251.00         1

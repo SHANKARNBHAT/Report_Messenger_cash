@@ -1,129 +1,104 @@
-Generated on: 2026-12-22 17:59:05
+Generated on: 2026-12-23 17:54:50
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
-    symbol  rvol    close daily_range  atr_14  is_active        trend  action
-   BELRISE  4.09   278.84       17.20    9.53          1      Bullish  1.Long
-   TFCILTD  3.08   156.66       27.09    6.74          1      Bullish  1.Long
-      LTTS  2.57  4709.80      281.30  123.56          1      Bullish  1.Long
-  ONEPOINT  2.52    91.69        9.44    4.23          1      Bullish  1.Long
-LAURUSLABS  2.47  2860.00      148.40   87.32          1      Bullish  1.Long
-      SBCL  2.30  1128.70       83.50   68.99          1      Bullish  1.Long
-      KMEW  2.16   728.45       42.75   29.46          1      Bullish  1.Long
-   ACUTAAS  1.93  4443.50      246.80  131.14          1      Bullish  1.Long
-SHREEJISPG  1.92   908.90       74.50   27.83          1      Bullish  1.Long
-  BOSCHLTD  1.91 54735.00     2805.00 1505.71          1      Bullish  1.Long
-ASTRAMICRO  1.88  1775.50       91.60   68.30          1      Bullish  1.Long
- SOUTHBANK  1.83    47.76        3.70    2.10          1      Bullish  1.Long
-       FSL  1.74   304.90       11.20    8.94          1      Bullish  1.Long
-    AVALON  1.72  2346.80      178.00  108.81          1      Bullish  1.Long
-       SBC  1.66    78.02        9.27    3.19          1      Bullish  1.Long
-    ANURAS  1.57  1350.50      106.10   29.97          1      Bullish  1.Long
-      PGEL  1.52   542.80       26.75   20.46          1      Bullish  1.Long
-POONAWALLA  1.48   528.15       18.50   13.24          0      Bullish  1.Long
-     CUPID  1.43   402.90       42.30   22.73          0      Bullish  1.Long
-WELSPUNLIV  1.40   261.20       15.20   10.61          0      Bullish  1.Long
-   RBLBANK  1.35   405.00       14.65   13.49          0      Bullish  1.Long
-    CPPLUS  1.32  4194.90      167.90  167.51          0      Bullish  1.Long
-ATHERENERG  1.27  2160.00      104.90   75.64          0      Bullish  1.Long
- SHADOWFAX  1.22   316.45       19.70   11.16          0      Bullish  1.Long
-BHARTIARTL  1.19  1990.00       56.00   40.75          0      Bullish  1.Long
-  JSWINFRA  1.19   324.40       15.85   11.78          0      Bullish  1.Long
-  FORCEMOT  1.18 26320.00     1260.00 1006.43          0      Bullish  1.Long
-   HDFCAMC  1.16  2671.70      108.90   65.96          0      Bullish  1.Long
-JAYNECOIND  1.15    95.74        3.42    3.13          0      Bullish  1.Long
-   PVRINOX  1.11  1640.80       56.40   54.21          0      Bullish  1.Long
-  DIVISLAB  1.10 12924.00      354.00  286.14          0      Bullish  1.Long
-   ASTERDM  1.09   874.80       38.40   30.65          0      Bullish  1.Long
-      NHPC  1.09    77.10        2.00    1.36          0      Bullish  1.Long
-     PARAS  1.07  1642.00       97.60   92.59          0      Bullish  1.Long
- CYIENTDLM  1.02   875.75       44.00   37.39          0      Bullish  1.Long
-       SCI 14.41   232.86       32.00    9.83          1      Bearish 2.Short
-      IIFL  4.89   444.10       48.90   24.03          1      Bearish 2.Short
-  ANANTRAJ  3.84   407.50       34.45   14.69          1      Bearish 2.Short
-      CGCL  3.76   199.04       44.42   13.08          1      Bearish 2.Short
-WAAREEENER  3.56  1923.50      116.90   81.66          1      Bearish 2.Short
-   KTKBANK  2.16   273.55       16.85   10.38          1      Bearish 2.Short
-   JPPOWER  2.13    10.99        0.39    0.34          1      Bearish 2.Short
-    SMLMAH  2.05  4279.30      222.70  138.04          1      Bearish 2.Short
-    SUZLON  2.02    31.02        1.46    0.94          1      Bearish 2.Short
-    JIOFIN  1.96   201.78        4.96    3.90          1      Bearish 2.Short
-      TEGA  1.94  1385.80       79.70   52.98          1      Bearish 2.Short
-TRANSRAILL  1.92   387.95       21.15   10.04          1      Bearish 2.Short
-  ASHOKLEY  1.90   142.00        4.60    3.37          1      Bearish 2.Short
-       VMM  1.74    82.27        3.32    3.31          1      Bearish 2.Short
-       OIL  1.71   415.50       12.90    8.79          1      Bearish 2.Short
-       PFC  1.65   302.50        9.35    5.91          1      Bearish 2.Short
-    VIYASH  1.56   215.00        6.76    6.61          1      Bearish 2.Short
-ADANIENSOL  1.52  1265.50       64.80   41.71          1      Bearish 2.Short
-     TARIL  1.50   270.90        9.50    7.44          0      Bearish 2.Short
-BANDHANBNK  1.43   149.51        7.32    5.09          0      Bearish 2.Short
-   TIINDIA  1.31  2014.90       78.10   55.41          0      Bearish 2.Short
-      RVNL  1.23   181.60        5.25    4.88          0      Bearish 2.Short
-    CONCOR  1.23   405.80       12.40    8.69          0      Bearish 2.Short
-  INOXWIND  1.22    49.56        2.57    1.89          0      Bearish 2.Short
-JAICORPLTD  1.18    79.89        2.20    2.09          0      Bearish 2.Short
-SHANTIGOLD  1.18   186.76       16.71    9.35          0      Bearish 2.Short
- NTPCGREEN  1.17    79.07        1.47    1.32          0      Bearish 2.Short
-      IDEA  1.16    10.83        0.39    0.35          0      Bearish 2.Short
-      NMDC  1.13    65.00        1.34    1.07          0      Bearish 2.Short
-   HYUNDAI  1.12  1833.30       50.00   41.05          0      Bearish 2.Short
-LLOYDSENGG  1.09    73.45        4.33    3.16          0      Bearish 2.Short
-     APTUS  1.09   155.34        5.93    4.46          0      Bearish 2.Short
-      ZEEL  1.07    59.91        2.96    2.17          0      Bearish 2.Short
-COCHINSHIP  1.05  1083.90       31.50   26.31          0      Bearish 2.Short
-    M&MFIN  1.04   256.25        7.60    6.40          0      Bearish 2.Short
-     KROSS 12.76   263.10       42.40   13.61          1 Undetermined 3.Watch
-  APARINDS  2.98 15200.00     1533.00  696.79          1 Undetermined 3.Watch
-     IOLCP  2.70   155.22        9.49    6.67          1 Undetermined 3.Watch
- REDINGTON  2.22   321.05       20.70   12.18          1 Undetermined 3.Watch
-TECHNOCRAF  2.11   519.25       71.95   21.30          1 Undetermined 3.Watch
-       SRF  2.03  2525.00      167.80   73.16          1 Undetermined 3.Watch
-     WABAG  1.79  1891.20       68.00   42.64          1 Undetermined 3.Watch
-   PAISALO  1.78    70.26        5.38    2.12          1 Undetermined 3.Watch
-   ICICIGI  1.76  1655.40       49.10   35.37          1 Undetermined 3.Watch
-       RIR  1.69   114.94        7.11    4.62          0 Undetermined 3.Watch
-     LUPIN  1.64  2145.00       83.10   56.70          1 Undetermined 3.Watch
-     DMART  1.44  3459.00       87.40   85.01          0 Undetermined 3.Watch
-    COLPAL  1.38  1624.00       91.90   39.44          0 Undetermined 3.Watch
-   YESBANK  1.37    18.32        0.91    0.52          0 Undetermined 3.Watch
-CASTROLIND  1.31   189.96        3.26    2.04          0 Undetermined 3.Watch
-  SHANKESH  1.19    68.33        5.68    3.30          0 Undetermined 3.Watch
-   SBICARD  1.17   534.85       15.90   12.97          0 Undetermined 3.Watch
-     AEQUS  1.14   243.89       11.14    9.23          0 Undetermined 3.Watch
-     CANBK  1.07   123.85        4.66    4.17          0 Undetermined 3.Watch
-  LALITHAA  1.05   282.25       16.65   14.20          0 Undetermined 3.Watch
-DHOOTTRANS  1.05  1875.60       94.90   69.58          0 Undetermined 3.Watch
- IBULLSLTD  1.03    26.56        1.70    1.16          0 Undetermined 3.Watch
-CHOLAHLDNG  1.02  1370.00       48.00   41.86          0 Undetermined 3.Watch
-    NAZARA  1.01   374.95       17.20   14.19          0 Undetermined 3.Watch
-ENGINERSIN  3.12   327.70       10.25   12.30          1      Bullish  4.Wait
-       AYE  2.91   111.37        4.69    5.18          1      Bearish  4.Wait
-     BSOFT  2.05   267.00        9.50   10.91          1      Bearish  4.Wait
-  GODREJCP  2.04   873.45       20.40   23.35          1 Undetermined  4.Wait
-   SEDEMAC  1.50  3790.00      118.00  131.47          1 Undetermined  4.Wait
-  GLENMARK  1.41  3330.80       85.10  108.92          0      Bullish  4.Wait
-PIRAMALFIN  1.40  1805.60       37.40   62.39          0      Bearish  4.Wait
-    PFOCUS  1.35   247.06       12.27   12.27          0      Bearish  4.Wait
-    BIOCON  1.32   432.20        8.85   11.03          0      Bullish  4.Wait
-    VOLTAS  1.29  1194.00       34.10   35.39          0 Undetermined  4.Wait
-   ABSLAMC  1.28   874.00       18.80   24.93          0      Bearish  4.Wait
-   ETERNAL  1.27   397.95        6.85    9.42          0      Bullish  4.Wait
-  SHREECEM  1.27 22175.00      430.00  550.00          0 Undetermined  4.Wait
-       KRN  1.26  1082.20       45.20   45.93          0      Bearish  4.Wait
-LIQUIDIETF  1.26   999.99        0.02    0.02          0 Undetermined  4.Wait
-PREMIERENE  1.23   697.25       19.00   28.45          0      Bearish  4.Wait
-     TITAN  1.20  4800.00       86.10  116.04          0      Bullish  4.Wait
-      AZAD  1.19  2870.50       88.00   93.42          0      Bullish  4.Wait
-JINDALSTEL  1.19  1098.10       26.50   27.87          0 Undetermined  4.Wait
-BANKBARODA  1.18   290.30        8.70    9.31          0      Bullish  4.Wait
-      RAIN  1.13   142.57        5.80    6.19          0      Bearish  4.Wait
-  MAHABANK  1.12    84.37        4.07    4.57          0      Bullish  4.Wait
-      SBIN  1.10  1086.20       24.30   24.53          0      Bullish  4.Wait
- MVELECTRO  1.10   685.50       27.00   29.89          0 Undetermined  4.Wait
- KOTAKBANK  1.08   514.25        9.50   11.08          0      Bullish  4.Wait
-    AETHER  1.07  1987.00       70.00   71.10          0      Bullish  4.Wait
-      NTPC  1.06   317.90        5.60    5.82          0 Undetermined  4.Wait
-     PTCIL  1.04 27240.00      985.00 1226.79          0      Bullish  4.Wait
-    CYIENT  1.04  1494.80       58.70   59.33          0      Bullish  4.Wait
-    RECLTD  1.02   278.35        5.30    5.75          0      Bearish  4.Wait
-     HDBFS  1.02   502.10       11.05   12.06          0      Bearish  4.Wait
+    symbol  rvol    close daily_range atr_14  is_active        trend  action
+ CYIENTDLM  8.82   962.75      110.50  43.29          1      Bullish  1.Long
+  BOSCHLTD  4.05  3270.00      510.00 110.30          1      Bullish  1.Long
+  AEGISLOG  2.50  1574.10      114.10  57.40          1      Bullish  1.Long
+PHOENIXLTD  2.06  2300.00      103.50  72.93          1      Bullish  1.Long
+ TIPSMUSIC  1.98   774.40       39.05  30.65          1      Bullish  1.Long
+      KMEW  1.93   749.85       33.50  30.69          1      Bullish  1.Long
+  MAHABANK  1.69    89.90        5.43   4.71          1      Bullish  1.Long
+       FSL  1.67   300.45       11.45   8.58          1      Bullish  1.Long
+ASIANPAINT  1.59  2515.00       86.80  54.14          1      Bullish  1.Long
+NEULANDLAB  1.57 23865.00     1285.00 761.07          1      Bullish  1.Long
+ MAXHEALTH  1.55  1109.00       35.40  29.24          1      Bullish  1.Long
+   BELRISE  1.45   284.75       13.31  10.10          0      Bullish  1.Long
+    MARUTI  1.40 13450.00      280.00 260.57          0      Bullish  1.Long
+   TFCILTD  1.39   160.44       12.60   7.56          0      Bullish  1.Long
+    CPPLUS  1.38  4434.00      274.40 180.83          0      Bullish  1.Long
+   SAILIFE  1.36  2217.90      113.50  77.34          0      Bullish  1.Long
+    GRASIM  1.30  3103.00       79.60  68.62          0      Bullish  1.Long
+APOLLOHOSP  1.24  9484.50      242.00 157.86          0      Bullish  1.Long
+     CIPLA  1.22  1564.50       53.40  37.84          0      Bullish  1.Long
+     DIXON  1.20 12420.00      489.00 431.79          0      Bullish  1.Long
+SHREEJISPG  1.18   911.25       40.25  30.00          0      Bullish  1.Long
+   DRREDDY  1.14  1345.00       60.50  37.97          0      Bullish  1.Long
+      SBCL  1.09  1165.40      123.70  73.18          0      Bullish  1.Long
+    NAUKRI  1.07  1205.10       49.10  37.14          0      Bullish  1.Long
+KALYANKJIL  1.05   715.90       32.40  27.49          0      Bullish  1.Long
+    AVALON  1.05  2415.80      127.00 111.96          0      Bullish  1.Long
+       PWL  1.03   147.57        7.59   5.16          0      Bullish  1.Long
+      CAMS  1.00   733.35       30.50  22.16          0      Bullish  1.Long
+    M&MFIN  4.22   257.40       12.80   6.61          1      Bearish 2.Short
+       AYE  3.32   113.97        7.23   5.53          1      Bearish 2.Short
+GENUSPOWER  3.07   221.80        9.95   9.22          1      Bearish 2.Short
+    KAYNES  2.31  2694.00      184.00  76.75          1      Bearish 2.Short
+      IIFL  2.28   469.25       29.05  24.21          1      Bearish 2.Short
+  INOXWIND  2.12    50.86        2.61   1.96          1      Bearish 2.Short
+  ANANTRAJ  1.95   421.15       25.20  15.98          1      Bearish 2.Short
+       SCI  1.90   218.51       15.36  10.66          1      Bearish 2.Short
+       PFC  1.90   304.95       12.00   6.36          1      Bearish 2.Short
+MANAPPURAM  1.65   257.65       21.65   9.86          1      Bearish 2.Short
+ PREMEXPLN  1.60   563.30       32.10  20.70          0      Bearish 2.Short
+      RVNL  1.49   184.08        7.39   5.06          0      Bearish 2.Short
+    RECLTD  1.42   282.40       12.55   6.33          0      Bearish 2.Short
+    VIYASH  1.41   227.09       13.25   7.03          0      Bearish 2.Short
+     APTUS  1.41   159.69        8.54   4.73          0      Bearish 2.Short
+      HEXT  1.30   476.30       20.70  17.30          0      Bearish 2.Short
+TRANSRAILL  1.30   382.70       11.40  10.14          0      Bearish 2.Short
+   JPPOWER  1.27    11.09        0.53   0.37          0      Bearish 2.Short
+     TARIL  1.27   273.55        9.40   7.60          0      Bearish 2.Short
+    JIOFIN  1.26   204.50        4.34   3.99          0      Bearish 2.Short
+ COALINDIA  1.25   382.40        7.95   5.28          0      Bearish 2.Short
+    SUZLON  1.19    31.30        1.13   0.94          0      Bearish 2.Short
+    EMMVEE  1.19   236.00       13.70  10.46          0      Bearish 2.Short
+INDUSTOWER  1.16   371.00        8.95   7.14          0      Bearish 2.Short
+  LLOYDSME  1.15  1590.10       62.40  52.39          0      Bearish 2.Short
+ EDELWEISS  1.12   110.94        4.83   3.88          0      Bearish 2.Short
+    SMLMAH  1.10  4302.70      164.00 139.49          0      Bearish 2.Short
+       VMM  1.07    85.81        4.44   3.37          0      Bearish 2.Short
+   HAVELLS  1.06  1034.80       30.30  23.84          0      Bearish 2.Short
+       RIR 15.59   131.66       22.98   6.06          1 Undetermined 3.Watch
+     IREDA  8.49   116.74       11.83   4.23          1 Undetermined 3.Watch
+      CGCL  7.66   225.76       20.50  14.89          1 Undetermined 3.Watch
+  AEROFLEX  2.82   502.10       45.55  22.60          1 Undetermined 3.Watch
+       SRF  2.38  2488.90      123.00  76.31          1 Undetermined 3.Watch
+  TEMPSENS  2.11   604.00       34.00  24.60          1 Undetermined 3.Watch
+      IRFC  2.09    76.75        3.35   2.01          1 Undetermined 3.Watch
+     KROSS  1.65   262.60       15.50  14.11          1 Undetermined 3.Watch
+    COLPAL  1.43  1615.00       40.00  39.58          0 Undetermined 3.Watch
+    MOLBIO  1.38  1494.00       72.30  54.06          0 Undetermined 3.Watch
+     DEEPA  1.11   172.57       10.69   6.92          0 Undetermined 3.Watch
+       OIL  2.70   418.50        5.80   8.89          1      Bearish  4.Wait
+    INDIGO  2.68  5412.50      113.50 131.25          1      Bullish  4.Wait
+WAAREEENER  2.24  1929.20       44.40  81.63          1      Bearish  4.Wait
+      LTTS  1.82  4694.10      117.00 126.37          1      Bullish  4.Wait
+ SOUTHBANK  1.62    46.87        1.63   1.90          1 Undetermined  4.Wait
+   ACUTAAS  1.53  4525.00      123.00 132.39          1      Bullish  4.Wait
+      ZEEL  1.52    59.54        1.64   2.17          1      Bearish  4.Wait
+  LALITHAA  1.44   290.45       12.75  14.14          0 Undetermined  4.Wait
+     SYRMA  1.36  1698.00       49.80  60.97          0      Bullish  4.Wait
+IDFCFIRSTB  1.36    81.00        1.53   2.39          0      Bullish  4.Wait
+ CREDITACC  1.30   882.25       14.80  31.10          0      Bearish  4.Wait
+   PAISALO  1.29    70.76        1.88   2.13          0 Undetermined  4.Wait
+ KOTAKBANK  1.27   510.60        9.05  11.16          0      Bullish  4.Wait
+      VAML  1.26   353.65       13.50  17.24          0 Undetermined  4.Wait
+      IDEA  1.23    10.86        0.27   0.33          0      Bearish  4.Wait
+KARURVYSYA  1.20   310.30       11.55  14.03          0      Bearish  4.Wait
+      TEGA  1.18  1390.30       47.20  52.51          0      Bearish  4.Wait
+JAYNECOIND  1.17    94.77        2.92   2.98          0      Bullish  4.Wait
+       KRN  1.15  1049.05       42.10  45.33          0      Bearish  4.Wait
+       SBC  1.12    78.90        2.73   3.27          0      Bullish  4.Wait
+AUROPHARMA  1.11  1938.00       37.30  43.66          0      Bullish  4.Wait
+LAURUSLABS  1.10  2881.30       69.20  89.16          0      Bullish  4.Wait
+  PETRONET  1.10   339.35        7.55   9.31          0      Bullish  4.Wait
+   ICICIGI  1.08  1664.50       31.00  33.09          0 Undetermined  4.Wait
+    360ONE  1.06  1262.00       34.80  35.84          0      Bullish  4.Wait
+      RAIN  1.06   143.50        3.24   5.92          0      Bearish  4.Wait
+  ASHOKLEY  1.05   142.00        1.50   3.20          0      Bearish  4.Wait
+PREMIERENE  1.05   701.00       23.25  29.67          0      Bearish  4.Wait
+  JYOTICNC  1.04  1188.90       43.20  45.60          0      Bullish  4.Wait
+  SHREECEM  1.01 22280.00      475.00 534.64          0 Undetermined  4.Wait
+   SBICARD  1.01   536.95        7.70  11.48          0      Bearish  4.Wait
+  FORCEMOT  1.00 26720.00      985.00 998.21          0      Bullish  4.Wait
