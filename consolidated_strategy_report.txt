@@ -1,4 +1,4 @@
-Generated on: 2026-12-24 17:44:46
+Generated on: 2026-12-25 17:45:53
 • Market Baseline: Nifty 50 is currently Bullish (Close vs 200 SMA & SMA 20 vs SMA 50).
 
 ## bullish_overlaps
@@ -31,26 +31,6 @@ TATACONSUM         1    1166.20      -
 
 ## signal_log
     symbol signal_date strategy_type    bias  lot_size
-       BEL  2026-12-10  RSI_Strategy BULLISH         1
-   CGPOWER  2026-12-10 SMA_Crossover BEARISH         1
-COCHINSHIP  2026-12-10 SMA_Crossover BEARISH         1
-DHOOTTRANS  2026-12-10  RSI_Strategy BULLISH         1
-      EMIL  2026-12-10 SMA_Crossover BEARISH         1
-   FRACTAL  2026-12-10  RSI_Strategy BULLISH         1
-       KEI  2026-12-10 SMA_Crossover BEARISH         1
-    MARICO  2026-12-10  RSI_Strategy BULLISH         1
-    MARUTI  2026-12-10  RSI_Strategy BULLISH         1
-   MAZDOCK  2026-12-10 SMA_Crossover BEARISH         1
-  MTARTECH  2026-12-10  RSI_Strategy BULLISH         1
-MUTHOOTFIN  2026-12-10 SMA_Crossover BEARISH         1
-      OFSS  2026-12-10 SMA_Crossover BEARISH         1
-       OIL  2026-12-10 SMA_Crossover BEARISH         1
-   OLAELEC  2026-12-10 SMA_Crossover BEARISH         1
-PIDILITIND  2026-12-10 SMA_Crossover BULLISH         1
-    RADICO  2026-12-10 SMA_Crossover BULLISH         1
-SAMMAANCAP  2026-12-10 SMA_Crossover BEARISH         1
-  TEMPSENS  2026-12-10  RSI_Strategy BULLISH         1
-UTTAMSUGAR  2026-12-10  RSI_Strategy BULLISH         1
 ASIANPAINT  2026-12-11 SMA_Crossover BULLISH         1
 AUROPHARMA  2026-12-11  RSI_Strategy BULLISH         1
 BAJAJ-AUTO  2026-12-11 SMA_Crossover BULLISH         1
